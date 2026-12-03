@@ -34,21 +34,26 @@
 
 | Pillar | Subject | Code File | Keywords |
 | :--- | :--- | :--- | :--- |
-| Pillar-01 | Subject-02 | `code_01_external_access_analyzer_guard.py` | IAM Access Analyzer, External Access, Cross-Account Audit |
-| Pillar-01 | Subject-02 | `code_02_unused_access_analyzer_guard.py` | Unused Access Analyzer, UnusedIAMRole, 1-Day Retention |
-| Pillar-01 | Subject-02 | `code_03_iam_policy_grammar_validator.py` | ValidatePolicy, IAM Grammar, Wildcard PassRole Check |
-| Pillar-01 | Subject-02 | `code_04_custom_check_access_not_granted.py` | CheckAccessNotGranted, Automated Reasoning, s3:PutBucketPolicy |
-| Pillar-01 | Subject-02 | `code_05_custom_check_no_new_access.py` | CheckNoNewAccess, Privilege Escalation Diff, Baseline Guard |
-| Pillar-01 | Subject-02 | `code_06_unused_findings_auditor.py` | ListFindingsV2, GetFindingV2, Dormant Role Inventory |
-| Pillar-01 | Subject-02 | `code_07_cloudtrail_policy_generator.py` | StartPolicyGeneration, GetGeneratedPolicy, CloudTrail Least Privilege |
-| Pillar-01 | Subject-02 | `code_08_sns_security_alert_topic.py` | IAMAccessAnalyzerFindingNotifications, KMS SNS Alert |
-| Pillar-01 | Subject-02 | `code_09_eventbridge_iam_policy_rule.py` | EventBridge CloudTrail Rule, CreatePolicy, PutRolePolicy |
-| Pillar-01 | Subject-02 | `code_10_eventbridge_unused_access_rule.py` | WorkshopUnusedAccess-EventBridgeRule, Unused Finding Routing |
-| Pillar-01 | Subject-02 | `code_11_lambda_policy_validator_guard.py` | LambdaPolicyValidatorFunction, Scoped Execution Role |
-| Pillar-01 | Subject-02 | `code_12_codecommit_policy_repo_guard.py` | CodeCommit Source Vault, vault-iam-policy-iac-repo |
-| Pillar-01 | Subject-02 | `code_13_codebuild_iac_policy_scanner.py` | IacScanPolicyValidator, cfn-policy-validator CI Scan |
-| Pillar-01 | Subject-02 | `code_14_codepipeline_security_gate.py` | VaultIamPolicySecurityGate, Shift-Left CI/CD Gate |
-| Pillar-01 | Subject-02 | `code_15_secops_devops_boundary_guard.py` | Permissions Boundary, DevOpsRole Guardrail |
-| Pillar-01 | Subject-02 | `code_16_s3_permissions_artifact_guard.py` | permissions.json Bucket, Block Public Access, TLS Only |
-| Pillar-01 | Subject-02 | `code_17_cloudwatch_analyzer_alarm_guard.py` | VaultValidatorLambdaErrorAlarm, Lambda Error Alert |
-| Pillar-01 | Subject-02 | `code_18_sandbox_master_teardown_guard.py` | Reverse-Order Teardown, Sandbox Cleanup Kill-Switch |
+
+### Subject-02: Refining IAM Permissions Like A Pro
+
+| Code File (Tap to Open) | Keywords & Architecture Controls |
+| :--- | :--- |
+| [`code_01_external_access_analyzer_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_01_external_access_analyzer_guard.py) | IAM Access Analyzer, External Access, Cross-Account & Public Resource Audit |
+| [`code_02_unused_access_analyzer_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_02_unused_access_analyzer_guard.py) | Unused Access Analyzer, UnusedIAMRole, UnusedPermissions, 1-Day Retention |
+| [`code_03_iam_policy_grammar_validator.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_03_iam_policy_grammar_validator.py) | ValidatePolicy, IAM Grammar, Wildcard PassRole, Security Warning Filter |
+| [`code_04_custom_check_access_not_granted.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_04_custom_check_access_not_granted.py) | CheckAccessNotGranted, Automated Reasoning, s3:PutBucketPolicy Red Line |
+| [`code_05_custom_check_no_new_access.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_05_custom_check_no_new_access.py) | CheckNoNewAccess, Privilege Escalation Diff, Baseline Policy Comparison |
+| [`code_06_unused_findings_auditor.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_06_unused_findings_auditor.py) | ListFindingsV2, GetFindingV2, Stale Credentials, Dormant Role Inventory |
+| [`code_07_cloudtrail_policy_generator.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_07_cloudtrail_policy_generator.py) | StartPolicyGeneration, GetGeneratedPolicy, CloudTrail Least-Privilege Synthesis |
+| [`code_08_sns_security_alert_topic.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_08_sns_security_alert_topic.py) | IAMAccessAnalyzerFindingNotifications, KMS Encrypted SNS, Admin Email Alert |
+| [`code_09_eventbridge_iam_policy_rule.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_09_eventbridge_iam_policy_rule.py) | EventBridge CloudTrail Rule, CreatePolicy, PutRolePolicy Real-Time Capture |
+| [`code_10_eventbridge_unused_access_rule.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_10_eventbridge_unused_access_rule.py) | WorkshopUnusedAccess-EventBridgeRule, Active Unused Finding Routing |
+| [`code_11_lambda_policy_validator_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_11_lambda_policy_validator_guard.py) | LambdaPolicyValidatorFunction, Least-Privilege Execution Role, Waiter |
+| [`code_12_codecommit_policy_repo_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_12_codecommit_policy_repo_guard.py) | CodeCommit Source Vault, vault-iam-policy-iac-repo, Main Branch Init |
+| [`code_13_codebuild_iac_policy_scanner.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_13_codebuild_iac_policy_scanner.py) | IacScanPolicyValidator, cfn-policy-validator, CI/CD Static Policy Scan |
+| [`code_14_codepipeline_security_gate.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_14_codepipeline_security_gate.py) | VaultIamPolicySecurityGate, Shift-Left CI/CD Pipeline Security Gate |
+| [`code_15_secops_devops_boundary_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_15_secops_devops_boundary_guard.py) | Permissions Boundary, DevOpsRole Guardrail, Deny Boundary Deletion |
+| [`code_16_s3_permissions_artifact_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_16_s3_permissions_artifact_guard.py) | permissions.json Artifact Bucket, Block Public Access, AES-256, TLS Only |
+| [`code_17_cloudwatch_analyzer_alarm_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_17_cloudwatch_analyzer_alarm_guard.py) | VaultValidatorLambdaErrorAlarm, Lambda Error Monitoring, SNS Escalation |
+| [`code_18_sandbox_master_teardown_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_18_sandbox_master_teardown_guard.py) | Reverse-Order Teardown, 7-Layer Sandbox Cleanup, Cost Protection Kill-Switch |
