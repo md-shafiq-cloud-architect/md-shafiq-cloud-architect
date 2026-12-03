@@ -28,3 +28,27 @@
 | [`code_19_cdk_tip_role_pair_stack.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI/code_19_cdk_tip_role_pair_stack.py) | CDK AssetsStack, BootstrapRole, IdentityEnhancedRole, sts:SetContext |
 | [`code_20_oidc_token_refresh_timer_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI/code_20_oidc_token_refresh_timer_guard.py) | Single-Use JWT Replay Guard, SHA-256 Ledger, 60s Refresh Timer |
 | [`code_21_master_genai_idc_teardown.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI/code_21_master_genai_idc_teardown.py) | Reverse-Order Master Teardown Kill-Switch, CloudFormation Cleanup |
+
+
+## Global 5-Pillar Search Index
+
+| Pillar | Subject | Code File | Keywords |
+| :--- | :--- | :--- | :--- |
+| Pillar-01 | Subject-02 | `code_01_external_access_analyzer_guard.py` | IAM Access Analyzer, External Access, Cross-Account Audit |
+| Pillar-01 | Subject-02 | `code_02_unused_access_analyzer_guard.py` | Unused Access Analyzer, UnusedIAMRole, 1-Day Retention |
+| Pillar-01 | Subject-02 | `code_03_iam_policy_grammar_validator.py` | ValidatePolicy, IAM Grammar, Wildcard PassRole Check |
+| Pillar-01 | Subject-02 | `code_04_custom_check_access_not_granted.py` | CheckAccessNotGranted, Automated Reasoning, s3:PutBucketPolicy |
+| Pillar-01 | Subject-02 | `code_05_custom_check_no_new_access.py` | CheckNoNewAccess, Privilege Escalation Diff, Baseline Guard |
+| Pillar-01 | Subject-02 | `code_06_unused_findings_auditor.py` | ListFindingsV2, GetFindingV2, Dormant Role Inventory |
+| Pillar-01 | Subject-02 | `code_07_cloudtrail_policy_generator.py` | StartPolicyGeneration, GetGeneratedPolicy, CloudTrail Least Privilege |
+| Pillar-01 | Subject-02 | `code_08_sns_security_alert_topic.py` | IAMAccessAnalyzerFindingNotifications, KMS SNS Alert |
+| Pillar-01 | Subject-02 | `code_09_eventbridge_iam_policy_rule.py` | EventBridge CloudTrail Rule, CreatePolicy, PutRolePolicy |
+| Pillar-01 | Subject-02 | `code_10_eventbridge_unused_access_rule.py` | WorkshopUnusedAccess-EventBridgeRule, Unused Finding Routing |
+| Pillar-01 | Subject-02 | `code_11_lambda_policy_validator_guard.py` | LambdaPolicyValidatorFunction, Scoped Execution Role |
+| Pillar-01 | Subject-02 | `code_12_codecommit_policy_repo_guard.py` | CodeCommit Source Vault, vault-iam-policy-iac-repo |
+| Pillar-01 | Subject-02 | `code_13_codebuild_iac_policy_scanner.py` | IacScanPolicyValidator, cfn-policy-validator CI Scan |
+| Pillar-01 | Subject-02 | `code_14_codepipeline_security_gate.py` | VaultIamPolicySecurityGate, Shift-Left CI/CD Gate |
+| Pillar-01 | Subject-02 | `code_15_secops_devops_boundary_guard.py` | Permissions Boundary, DevOpsRole Guardrail |
+| Pillar-01 | Subject-02 | `code_16_s3_permissions_artifact_guard.py` | permissions.json Bucket, Block Public Access, TLS Only |
+| Pillar-01 | Subject-02 | `code_17_cloudwatch_analyzer_alarm_guard.py` | VaultValidatorLambdaErrorAlarm, Lambda Error Alert |
+| Pillar-01 | Subject-02 | `code_18_sandbox_master_teardown_guard.py` | Reverse-Order Teardown, Sandbox Cleanup Kill-Switch |
