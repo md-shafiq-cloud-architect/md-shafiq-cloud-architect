@@ -101,3 +101,28 @@
 | [`code_20_access_analyzer_custom_policy_gate.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles/code_20_access_analyzer_custom_policy_gate.py) | CheckNoNewAccess, CheckAccessNotGranted, ValidatePolicy, Zelkova |
 | [`code_21_cloudtrail_least_privilege_generator.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles/code_21_cloudtrail_least_privilege_generator.py) | StartPolicyGeneration, GetGeneratedPolicy, CloudTrail, LeastPrivilege |
 | [`code_22_unused_credentials_rotator_reaper.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles/code_22_unused_credentials_rotator_reaper.py) | CredentialRotation, InactiveKeys, StaleRoles, AccessKeyLastUsed |
+
+# Global Cloud Security Architecture Catalog (5-Pillar Search Index)
+
+| Pillar | Subject | Code Name | Keywords |
+| :--- | :--- | :--- | :--- |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_01_org_all_features_root_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_02_centralized_root_access_hardening.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_03_foundational_ou_hierarchy_enforcer.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_04_scp_allowlist_guardrail_engine.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_05_rcp_external_data_perimeter.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_06_delegated_admin_resource_policy.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_07_declarative_inheritance_invalid_policy_detector.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_08_ec2_declarative_network_compute_lock.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_09_ec2_allowed_images_inspector_gate.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_10_s3_org_block_public_access_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_11_immutable_backup_airgapped_ransomware_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_12_tag_policy_abac_untagged_blindspot_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_13_iac_mandatory_tagging_stackhook_validator.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_14_chat_applications_security_guardrail.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_15_ai_services_optout_data_purge_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_16_security_hub_cspm_posture_enforcer.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_17_guardduty_8plan_runtime_agent_guard.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_18_inspector_and_bedrock_guardrail_enforcer.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_19_database_upgrade_rollout_phased_patch.py` | AWS Organizations, SCP, RCP, Governance |
+| Pillar-01 | Subject-05-AWS-Organizations-User-Guide | `code_20_org_lifecycle_state_eventbridge_watchdog.py` | AWS Organizations, SCP, RCP, Governance |
