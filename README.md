@@ -57,3 +57,9 @@
 | [`code_16_s3_permissions_artifact_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_16_s3_permissions_artifact_guard.py) | permissions.json Artifact Bucket, Block Public Access, AES-256, TLS Only |
 | [`code_17_cloudwatch_analyzer_alarm_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_17_cloudwatch_analyzer_alarm_guard.py) | VaultValidatorLambdaErrorAlarm, Lambda Error Monitoring, SNS Escalation |
 | [`code_18_sandbox_master_teardown_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro/code_18_sandbox_master_teardown_guard.py) | Reverse-Order Teardown, 7-Layer Sandbox Cleanup, Cost Protection Kill-Switch |
+
+## Global 5-Pillar Search Index
+
+| Pillar | Subject | Code Name | Search Keywords |
+| :--- | :--- | :--- | :--- |
+
