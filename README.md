@@ -75,7 +75,7 @@
 | [`code_17_cross_account_dual_trust_verifier.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-03-IAM-JSON-Policy-Element-Reference/code_17_cross_account_dual_trust_verifier.py) | Cross-Account Dual-Trust Verifier, Trusted Identity + Trusting Resource Joint Allow, Log Deny |
 | [`code_18_explicit_vs_implicit_deny_conflict_detector.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-03-IAM-JSON-Policy-Element-Reference/code_18_explicit_vs_implicit_deny_conflict_detector.py) | Explicit Deny vs Implicit Deny vs Explicit Allow Classifier, Wildcard Override Conflict Audit |
 
-### Subject-04: Delegate Access Across AWS Accounts Using IAM Roles
+### [Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles)
 
 | Code File (Tap to Open) | Keywords & Architecture Controls |
 | :--- | :--- |
