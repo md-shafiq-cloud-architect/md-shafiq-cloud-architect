@@ -74,3 +74,30 @@
 | [`code_16_permissions_boundary_intersection_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-03-IAM-JSON-Policy-Element-Reference/code_16_permissions_boundary_intersection_guard.py) | Permissions Boundary Effective Intersection, Privilege Escalation Ceiling, DevOps Role Audit |
 | [`code_17_cross_account_dual_trust_verifier.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-03-IAM-JSON-Policy-Element-Reference/code_17_cross_account_dual_trust_verifier.py) | Cross-Account Dual-Trust Verifier, Trusted Identity + Trusting Resource Joint Allow, Log Deny |
 | [`code_18_explicit_vs_implicit_deny_conflict_detector.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-03-IAM-JSON-Policy-Element-Reference/code_18_explicit_vs_implicit_deny_conflict_detector.py) | Explicit Deny vs Implicit Deny vs Explicit Allow Classifier, Wildcard Override Conflict Audit |
+
+### Pillar-01 / Subject-04: Delegate Access Across AWS Accounts Using IAM Roles
+
+| Code File | Pillar & Subject | Keywords |
+| :--- | :--- | :--- |
+| `code_01_cross_account_s3_role_delegation.py` | Pillar-01 / Subject-04 | AssumeRole, CrossAccount, S3, LeastPrivilege, SecureTransport |
+| `code_02_external_id_confused_deputy_guard.py` | Pillar-01 / Subject-04 | ExternalId, ConfusedDeputy, ThirdPartyAudit, AssumeRole |
+| `code_03_mfa_enforced_assume_role_guard.py` | Pillar-01 / Subject-04 | MFA, MultiFactorAuthPresent, MultiFactorAuthAge, EC2 |
+| `code_04_centralized_member_root_lockdown.py` | Pillar-01 / Subject-04 | Organizations, CentralizedRoot, DelegatedAdmin, RootLockdown |
+| `code_05_assume_root_emergency_unlock.py` | Pillar-01 / Subject-04 | AssumeRoot, S3UnlockBucketPolicy, RegionalSTS, RootSession |
+| `code_06_abac_tag_based_secret_guard.py` | Pillar-01 / Subject-04 | ABAC, PrincipalTag, ResourceTag, SecretsManager, TagLock |
+| `code_07_saml_idp_assertion_encryptor.py` | Pillar-01 / Subject-04 | SAML, Federation, AssumeRoleWithSAML, RegionalEndpoint |
+| `code_08_github_oidc_sub_claim_guard.py` | Pillar-01 / Subject-04 | OIDC, GitHubActions, WebIdentity, SubClaim, CICD |
+| `code_09_outbound_jwt_federation_guard.py` | Pillar-01 / Subject-04 | GetWebIdentityToken, OutboundFederation, JWT, ES384, ZeroSecret |
+| `code_10_cross_partition_federation_bridge.py` | Pillar-01 / Subject-04 | CrossPartition, GovCloud, China, AssumeRoleWithWebIdentity |
+| `code_11_sts_source_identity_tracker.py` | Pillar-01 / Subject-04 | SourceIdentity, RoleChaining, CloudTrail, AuditAttribution |
+| `code_12_transitive_session_tag_enforcer.py` | Pillar-01 / Subject-04 | TransitiveTagKeys, TagSession, RoleChaining, ABAC |
+| `code_13_session_policy_privilege_narrower.py` | Pillar-01 / Subject-04 | SessionPolicy, PolicyIntersection, PrivilegeNarrowing, STS |
+| `code_14_sts_active_session_revoker.py` | Pillar-01 / Subject-04 | AWSRevokeOlderSessions, TokenIssueTime, KillSwitch, Revoke |
+| `code_15_ec2_instance_profile_passrole_guard.py` | Pillar-01 / Subject-04 | InstanceProfile, PassRole, PassedToService, IMDSv2, EC2 |
+| `code_16_data_perimeter_identity_resource_guard.py` | Pillar-01 / Subject-04 | DataPerimeter, SCP, ResourceOrgID, SourceVpc, Organizations |
+| `code_17_permissions_boundary_delegation_guard.py` | Pillar-01 / Subject-04 | PermissionsBoundary, DelegatedAdmin, PrivilegeEscalation |
+| `code_18_fas_called_via_service_guard.py` | Pillar-01 / Subject-04 | CalledVia, ViaAWSService, ForwardAccessSessions, Athena, VPC |
+| `code_19_access_analyzer_external_preview.py` | Pillar-01 / Subject-04 | AccessAnalyzer, CreateAccessPreview, PublicAccess, S3Policy |
+| `code_20_access_analyzer_custom_policy_gate.py` | Pillar-01 / Subject-04 | CheckNoNewAccess, CheckAccessNotGranted, ValidatePolicy, Zelkova |
+| `code_21_cloudtrail_least_privilege_generator.py` | Pillar-01 / Subject-04 | StartPolicyGeneration, GetGeneratedPolicy, CloudTrail, LeastPrivilege |
+| `code_22_unused_credentials_rotator_reaper.py` | Pillar-01 / Subject-04 | CredentialRotation, InactiveKeys, StaleRoles, AccessKeyLastUsed |
