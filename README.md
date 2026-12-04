@@ -159,7 +159,7 @@
 | [`code_21_lifecycle_event_retry_dedup_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-06-AWS-Control-Tower-User-Guide/code_21_lifecycle_event_retry_dedup_guard.py) | EventBridge, UpdateManagedAccount, CreateManagedAccount, PrecheckOU |
 | [`code_22_decommission_precheck_orphan_scanner.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-06-AWS-Control-Tower-User-Guide/code_22_decommission_precheck_orphan_scanner.py) | DeleteLandingZone, BackupBaseline Check, Orphan StackSets & SCPs |
 
-#### Subject-07: Least Privilege with IAM Access Analyzer (AWS Workshop)
+#### [Subject-07: Least Privilege with IAM Access Analyzer (AWS Workshop)](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop)
 
 | Code File (Tap to Open) | Keywords & Architecture Controls |
 | :--- | :--- |
