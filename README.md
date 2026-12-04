@@ -158,3 +158,29 @@
 | [`code_20_governance_drift_auto_remediator.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-06-AWS-Control-Tower-User-Guide/code_20_governance_drift_auto_remediator.py) | ResetEnabledBaseline, ResetEnabledControl, DRIFTED Remediation |
 | [`code_21_lifecycle_event_retry_dedup_guard.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-06-AWS-Control-Tower-User-Guide/code_21_lifecycle_event_retry_dedup_guard.py) | EventBridge, UpdateManagedAccount, CreateManagedAccount, PrecheckOU |
 | [`code_22_decommission_precheck_orphan_scanner.py`](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-06-AWS-Control-Tower-User-Guide/code_22_decommission_precheck_orphan_scanner.py) | DeleteLandingZone, BackupBaseline Check, Orphan StackSets & SCPs |
+
+### Pillar-01 | Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop
+| Code Name | Keywords |
+| :--- | :--- |
+| `code_01_data_perimeter_trusted_identities_rcp.py` | AWS IAM, Data Perimeter, Access Analyzer, data, perimeter, trusted, identities, rcp |
+| `code_02_data_perimeter_trusted_resources_scp.py` | AWS IAM, Data Perimeter, Access Analyzer, data, perimeter, trusted, resources, scp |
+| `code_03_data_perimeter_expected_networks_scp.py` | AWS IAM, Data Perimeter, Access Analyzer, data, perimeter, expected, networks, scp |
+| `code_04_vpc_endpoint_strict_org_policy.py` | AWS IAM, Data Perimeter, Access Analyzer, vpc, endpoint, strict, org, policy |
+| `code_05_lambda_vpc_enforcement_config_rule.py` | AWS IAM, Data Perimeter, Access Analyzer, lambda, vpc, enforcement, config, rule |
+| `code_06_iam_role_trust_external_id_guard.py` | AWS IAM, Data Perimeter, Access Analyzer, iam, role, trust, external, id, guard |
+| `code_07_external_resource_sharing_block_scp.py` | AWS IAM, Data Perimeter, Access Analyzer, external, resource, sharing, block, scp |
+| `code_08_access_analyzer_basic_policy_validator.py` | AWS IAM, Data Perimeter, Access Analyzer, access, analyzer, basic, policy, validator |
+| `code_09_access_analyzer_no_public_access_check.py` | AWS IAM, Data Perimeter, Access Analyzer, access, analyzer, no, public, access, check |
+| `code_10_access_analyzer_denied_actions_check.py` | AWS IAM, Data Perimeter, Access Analyzer, access, analyzer, denied, actions, check |
+| `code_11_access_analyzer_no_new_access_diff.py` | AWS IAM, Data Perimeter, Access Analyzer, access, analyzer, no, new, access, diff |
+| `code_12_cloudtrail_least_privilege_policy_gen.py` | AWS IAM, Data Perimeter, Access Analyzer, cloudtrail, least, privilege, policy, gen |
+| `code_13_external_access_analyzer_findings_sync.py` | AWS IAM, Data Perimeter, Access Analyzer, external, access, analyzer, findings, sync |
+| `code_14_sqs_open_queue_auto_remediation.py` | AWS IAM, Data Perimeter, Access Analyzer, sqs, open, queue, auto, remediation |
+| `code_15_eventbridge_sns_analyzer_alerts.py` | AWS IAM, Data Perimeter, Access Analyzer, eventbridge, sns, analyzer, alerts |
+| `code_16_automated_policy_review_lambda_trigger.py` | AWS IAM, Data Perimeter, Access Analyzer, automated, policy, review, lambda, trigger |
+| `code_17_iam_permissions_boundary_guard.py` | AWS IAM, Data Perimeter, Access Analyzer, iam, permissions, boundary, guard |
+| `code_18_kms_key_policy_delegation_guard.py` | AWS IAM, Data Perimeter, Access Analyzer, kms, key, policy, delegation, guard |
+| `code_19_s3_prefix_least_privilege_policy.py` | AWS IAM, Data Perimeter, Access Analyzer, s3, prefix, least, privilege, policy |
+| `code_20_s3_mandatory_project_tag_bucket_policy.py` | AWS IAM, Data Perimeter, Access Analyzer, s3, mandatory, project, tag, bucket, policy |
+| `code_21_s3_abac_existing_request_tag_guard.py` | AWS IAM, Data Perimeter, Access Analyzer, s3, abac, existing, request, tag, guard |
+| `code_22_s3_mandatory_cost_center_null_guard.py` | AWS IAM, Data Perimeter, Access Analyzer, s3, mandatory, cost, center, null, guard |
