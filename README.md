@@ -185,3 +185,22 @@
 | [code_20_s3_mandatory_project_tag_bucket_policy.py](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop/code_20_s3_mandatory_project_tag_bucket_policy.py) | AWS IAM, Data Perimeter, Access Analyzer, S3 Mandatory Project Tag Bucket Policy |
 | [code_21_s3_abac_existing_request_tag_guard.py](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop/code_21_s3_abac_existing_request_tag_guard.py) | AWS IAM, Data Perimeter, Access Analyzer, S3 Abac Existing Request Tag Guard |
 | [code_22_s3_mandatory_cost_center_null_guard.py](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/blob/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop/code_22_s3_mandatory_cost_center_null_guard.py) | AWS IAM, Data Perimeter, Access Analyzer, S3 Mandatory Cost Center Null Guard |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_01_request_context_parc_evaluator.py | PARC, Request Context, MFA, SourceIp |
+
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_02_same_account_union_policy_guard.py | Same-Account Union, Explicit Deny Logs |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_03_cross_account_dual_approval_enforcer.py | Cross-Account Dual Allow, Trusted Account |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_04_explicit_deny_override_validator.py | Explicit vs Implicit Deny, IAM Reports |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_05_policy_troubleshooter_scp_boundary_guard.py | Access Troubleshooter, SCP Leak Guard |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_06_external_access_analyzer_deployer.py | External Access Analyzer, Zelkova, SLR |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_07_internal_access_analyzer_guard.py | Internal Access Analyzer, ListFindingsV2 |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_08_unused_access_analyzer_enforcer.py | Unused Access Analyzer, Stale Keys & Roles |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_09_access_analyzer_delegated_admin.py | Delegated Admin, Organizations Analyzer |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_10_access_analyzer_archive_rule_manager.py | Archive Rules, 20 Criteria, isPublic false |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_11_analyzer_error_findings_remediator.py | Error Findings, ACCESS_DENIED, Rescan |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_12_analyzer_eventbridge_alert_router.py | EventBridge, SNS, Access Preview Events |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_13_analyzer_security_hub_cspm_sync.py | Security Hub CSPM, ASFF Findings Sync |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_14_analyzer_cloudtrail_api_auditor.py | CloudTrail, Analyzer API Audit Forensics |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_15_iam_policy_best_practice_validator.py | ValidatePolicy, Policy Linter, Warnings |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_16_custom_policy_check_no_new_access.py | CheckNoNewAccess, CheckAccessNotGranted |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_17_centralized_root_scp_protection.py | Centralized Root Access, Root User SCP |
+| Pillar-01 | Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation | code_18_saml_federation_provider_hardener.py | SAML 2.0 Federation, SourceIdentity, Keys |
