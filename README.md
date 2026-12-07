@@ -263,6 +263,9 @@
 | [`code_19_cfn_codepipeline_cicd_automation.py`](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/blob/main/Subject-02-How-CloudFormation-Works/code_19_cfn_codepipeline_cicd_automation.py) | Notes [4, 172, 173, 174, 175, 176, 177, 178] |
 | [`code_20_cfn_zero_trust_iam_privatelink_audit.py`](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/blob/main/Subject-02-How-CloudFormation-Works/code_20_cfn_zero_trust_iam_privatelink_audit.py) | Notes [4, 2, 190 - 232] |
 
+---
+
+## 🛡️ [Pillar-04: Network Infrastructure & Perimeter Defense](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense)
 
 ### 🔗 [Subject-01: AWS Network Firewall Developer Guide](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-01-AWS-Network-Firewall-Developer-Guide)
 
