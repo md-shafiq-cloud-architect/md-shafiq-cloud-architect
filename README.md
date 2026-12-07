@@ -238,7 +238,7 @@
 | [`code_18_full_stack_safe_teardown_audit.py`](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/blob/main/Subject-01-Integrating-IAM-Access-Analyzer-into-a-CICD-Pipeline/code_18_full_stack_safe_teardown_audit.py) | `Notes [2, 31]` |
 
 
-### 🔗 Subject-02: How AWS CloudFormation Works
+### 🔗 [Subject-02: How AWS CloudFormation Works](https://github.commd-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-02-How-CloudFormation-Works)
 
 | Code File (Tap to Open) | Linked PDF Serials |
 | :--- | :--- |
