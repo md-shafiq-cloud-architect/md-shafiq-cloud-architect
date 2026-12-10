@@ -293,7 +293,7 @@
 | [`code_20_anfw_kms_fail_closed_privatelink_and_quotas.py`](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/blob/main/Subject-01-AWS-Network-Firewall-Developer-Guide/code_20_anfw_kms_fail_closed_privatelink_and_quotas.py) | Notes [4, 5, 20, 21, 22, 28, 29] |
 
 <!-- PILLAR-05-SUBJECT-05-START -->
-### Pillar-05: Enterprise Compliance, Continuous Auditing & Multi-Cloud Security
+### [Pillar-05: Enterprise Compliance, Continuous Auditing & Multi-Cloud Security](https://github.com/md-shafiq-cloud-architect/Pillar-05-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security)
 - **[Subject-05: AWS Security Reference Architecture (AWS SRA)](https://github.com/md-shafiq-cloud-architect/Pillar-05-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-05-AWS-Security-Reference-Architecture)** (`22 Hardened Guards`)
 
 | Script | Topic | Linked Note Serials | Keywords |
