@@ -764,3 +764,25 @@
 - **Pillar-05 | Subject-02-Microsoft-Cloud-Security-Benchmark** -> `code_22_mcsb_ai_model_registry_prompt_shield_metaprompt_guard.py` (`Subject-02 -> Notes [13, 14]`) — *MCSB v2, AI-1, AI-2, AI-3, MITRE ATLAS, Azure AI Content Safety, Prompt Shields, Spotlighting Meta-Prompts*
 - **Pillar-05 | Subject-02-Microsoft-Cloud-Security-Benchmark** -> `code_23_mcsb_ai_agent_hitl_defender_pyrit_redteam_guard.py` (`Subject-02 -> Notes [13, 14]`) — *MCSB v2, AI-4, AI-5, AI-6, AI-7, Entra Agent ID, Human-in-the-Loop, PyRIT, AI Red Teaming Agent*
 - **Pillar-05 | Subject-02-Microsoft-Cloud-Security-Benchmark** -> `code_24_mcsb_cis_v81_crosswalk_defender_portal_guard.py` (`Subject-02 -> Notes [14]`) — *MCSB v2, CIS Controls v8.1 Crosswalk, 82 Controls, Microsoft Defender Portal, DP-6 DP-7 DP-8 N/A Gap*
+
+### Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security / Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar
+- **code_01_waf_security_pillar_guard.py** — Azure Well-Architected Security Pillar & CIA Triad Posture Gatekeeper
+- **code_02_zero_trust_checklist_guard.py** — Zero Trust 12-Point Security Checklist (SE:01 to SE:12) Validator
+- **code_03_sdlc_supply_chain_guard.py** — Secure Development Lifecycle (SE:02) & Supply Chain Integrity Guard
+- **code_04_data_classification_guard.py** — Data Classification Taxonomy & Confidential Storage Guard (SE:03)
+- **code_05_segmentation_perimeter_guard.py** — Multi-Layered Identity, Network & Control/Data Plane Segmentation (SE:04)
+- **code_06_iam_zero_trust_pim_guard.py** — Zero-Trust IAM, PIM JIT/JEA & Hybrid Sync Protection Guard (SE:05)
+- **code_07_network_perimeter_egress_guard.py** — Zero-Trust Network Ingress/Egress Filtering & Forced Tunneling Guard (SE:06)
+- **code_08_data_encryption_tee_guard.py** — 3-Stage Data Encryption (Rest, Transit TLS 1.2+, In-Use TEE) Guard (SE:07)
+- **code_09_resource_hardening_azure_linux_guard.py** — Resource Hardening, Azure Linux Standard & Enumeration Guard (SE:08)
+- **code_10_secrets_keyvault_rotation_guard.py** — Application Secrets Protection, Dual-Key Rotation & Zero-Hardcoding Guard (SE:09)
+- **code_11_monitoring_vnet_flow_siem_guard.py** — Holistic Monitoring, VNet Flow Logs Migration & SIEM Correlation Guard (SE:10)
+- **code_12_security_testing_incident_guard.py** — Adversarial Security Testing & Bridge-Team Incident Response Guard (SE:11 & SE:12)
+- **code_13_landing_zone_shared_resp_guard.py** — Workload Landing Zone, Subscription Vending & Noisy Neighbor Guard
+- **code_14_ai_rag_grounding_lineage_guard.py** — AI Training, RAG Grounding Security Trimming & Data Lineage Guard
+- **code_15_responsible_ai_agent_escape_guard.py** — Responsible AI Content Safety, Agentic Escape Hatches & RTBF Guard
+- **code_16_mission_critical_stamp_kv_guard.py** — Mission-Critical Stateless Stamps, MSAL Caching & Stamp-Scoped Key Vault Guard
+- **code_17_front_door_global_edge_guard.py** — Azure Front Door Global Edge Caching, Header Filtering & CDN Retirement Guard
+- **code_18_saas_multitenant_isolation_guard.py** — Multi-Tenant SaaS CIAM, Tenant-Scoped Data Isolation & COGS Governance Guard
+- **code_19_aks_apim_firewall_vwan_guard.py** — Core Azure Services Security Guard (APIM, Azure Firewall, AKS Cilium, Virtual WAN)
+- **code_20_multiregion_dr_runbook_guard.py** — Multi-Region Disaster Recovery Tiers (Tier 0-3) & Failover/Failback Runbook Guard
