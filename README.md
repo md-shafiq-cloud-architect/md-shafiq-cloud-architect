@@ -639,7 +639,6 @@
 | Subject-02 | [`code_22_cloudwatch_xks_latency_cert_guard.py`](./Subject-02-AWS-KMS-Developer-Guide/code_22_cloudwatch_xks_latency_cert_guard.py) | CloudWatch XKS Latency & Cert Guard | `` | XksProxyLatency, TLS Cert Expiry, CloudWatch |
 
 ### Pillar 3: Container Security & Cryptographic Key Management
-
 * [Subject-05-Amazon-ECR-User-Guide README & X-Ray](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/README.md) — `Linked PDF Serials: [1–24]`
   * [code_01_ecr_private_repo_kms_and_immutable_tags.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_01_ecr_private_repo_kms_and_immutable_tags.py)
   * [code_02_ecr_registry_blob_mounting_and_dualstack_guard.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_02_ecr_registry_blob_mounting_and_dualstack_guard.py)
@@ -661,7 +660,6 @@
   * [code_18_ecr_service_quota_and_cloudwatch_alarm_guard.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_18_ecr_service_quota_and_cloudwatch_alarm_guard.py)
   * [code_19_ecr_eventbridge_and_cloudtrail_audit_guard.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_19_ecr_eventbridge_and_cloudtrail_audit_guard.py)
   * [code_20_ecr_bulk_skopeo_migration_and_digest_verifier.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_20_ecr_bulk_skopeo_migration_and_digest_verifier.py)
-
 
 * [Subject-05-Amazon-ECR-User-Guide README & X-Ray](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/README.md) — `Linked PDF Serials: [1–24]`
   * [code_01_ecr_private_repo_kms_and_immutable_tags.py](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/blob/main/Subject-05-Amazon-ECR-User-Guide/code_01_ecr_private_repo_kms_and_immutable_tags.py)
