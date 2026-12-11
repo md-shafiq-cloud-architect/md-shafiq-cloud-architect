@@ -811,3 +811,4 @@
 
 ### Pillar-05: Google Enterprise Compliance, Continuous Auditing & Multi-Cloud Security
 * **Subject-01:** `Google-Cloud-Security-Best-Practices-Center` (`code_01` to `code_24` | Notes `[1..49]` | Titan, ALTS, KMS/HSM, CSEK, Confidential Space, Zero-Touch/KAJ, Break-Glass, WIF, PAB, VPC-SC, Regional Endpoints, TLS 1.3/CNSA, Cloud Armor/NGFW, GKE Binary Auth, Shielded VM, GCS/BQ/SQL, Crypto-Erasure, Model Armor, SCC Premium, Incident Response)
+* **Subject-02:** `Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar` (`code_01` to `code_24` | Notes `[1..87]` | WAF Skills, Zero-Trust IAP, Shift-Left SLSA/OPA, Mandiant, SAIF, Gemini Autonomy, Assured Workloads, Multi-Agent A2A/MCP, Shared VPC, NGFW, Splunk Dataflow, BigQuery AEAD, Org Policies, Multi-Org Billing)
