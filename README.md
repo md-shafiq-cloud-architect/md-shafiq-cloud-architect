@@ -786,3 +786,25 @@
 - **code_18_saas_multitenant_isolation_guard.py** — Multi-Tenant SaaS CIAM, Tenant-Scoped Data Isolation & COGS Governance Guard
 - **code_19_aks_apim_firewall_vwan_guard.py** — Core Azure Services Security Guard (APIM, Azure Firewall, AKS Cilium, Virtual WAN)
 - **code_20_multiregion_dr_runbook_guard.py** — Multi-Region Disaster Recovery Tiers (Tier 0-3) & Failover/Failback Runbook Guard
+
+### Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security / Subject-04-Microsoft-Azure-AI-Security-and-Governance
+- **code_01_foundry_monitoring_sla_guard.py** — Microsoft Foundry Agent Monitoring Dashboard, SLA Latency & Success Rate Guard
+- **code_02_entra_keyless_trace_ingestion_guard.py** — Keyless Microsoft Entra Trace Ingestion & Local Auth Disable Guard
+- **code_03_sensitive_trace_pii_table_guard.py** — Sensitive Trace Content Protection (AppGenAIContent) & PII Redaction Guard
+- **code_04_tool_governance_mcp_allowlist_guard.py** — Save-Time Policy & Runtime Project toolControls MCP Allowlist Guard
+- **code_05_model_approval_eligibility_guard.py** — Approved Models Trailing-Slash & Direct-From-Azure Eligibility Guard
+- **code_06_hosted_agent_image_digest_guard.py** — Hosted Agent Container Image Digest (@sha256) & Agent Kind Governance Guard
+- **code_07_hosted_agent_egress_secret_header_guard.py** — Hosted Agent Egress Proxy, Blocked Routing Headers & Secret-Backed Transform Guard
+- **code_08_guardrails_harm_prompt_shields_guard.py** — Core Harm Content Filters, Prompt Shields & Base-64 Spotlighting Guard
+- **code_09_pii_groundedness_migration_blocklist_guard.py** — PII Filter, Text Blocklists & Retiring Groundedness Filter Migration Guard
+- **code_10_task_adherence_provenance_watermark_guard.py** — Agentic Task Adherence HITL, Protected Material & C2PA Provenance Watermark Guard
+- **code_11_keyless_entra_assistants_retirement_guard.py** — Keyless Entra ID Inference, Assistants API Retirement & Abuse Monitoring Cutoff Guard
+- **code_12_foundry_rbac_isolation_guard.py** — Foundry RBAC Role Isolation & Deprecated Azure AI Developer Role Blocker
+- **code_13_private_vnet_subnet_dns_guard.py** — Foundry Private Networking, Delegated /27 Subnet & Private DNS Forwarding Guard
+- **code_14_managed_vnet_nsp_perimeter_guard.py** — Managed Virtual Network Approved Outbound & Network Security Perimeter (NSP) Guard
+- **code_15_cmk_keyvault_purge_protection_guard.py** — Customer-Managed Key (CMK) Encryption, Soft-Delete & Purge Protection Guard
+- **code_16_ai_gateway_token_limit_byom_guard.py** — Azure AI Gateway / APIM Token Rate-Limit, Quota & Secure BYOM OBO Guard
+- **code_17_agent365_private_ca_trust_guard.py** — Microsoft Agent 365 Observability Role & Private CA Certificate Chain Guard
+- **code_18_iac_bicep_terraform_lock_guard.py** — Repeatable IaC Provisioning (Bicep/AzAPI) & CanNotDelete Resource Lock Guard
+- **code_19_foundry_agent_dr_failover_guard.py** — Foundry Agent Service Disaster Recovery, Cosmos PITR & 48-Hour Account Restore Guard
+- **code_20_azure_gov_sovereign_compliance_guard.py** — Azure Government Sovereign Endpoints (.us) & Compliance Audit Scope Guard
