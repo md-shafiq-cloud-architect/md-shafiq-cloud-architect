@@ -563,3 +563,29 @@
 | `code_18_cloudhsm_cloudwatch_health_alarms.py` | `Subject-01-AWS-CloudHSM-User-Guide` | CloudHSM CloudWatch Hardware Health & Key Quota Alarms (`CloudWatch, HsmUnhealthy, HsmTemperature, KeyCount, Monitoring`) | `Subject-01 -> Notes [139, 140, 148]` |
 | `code_19_cloudhsm_cloudtrail_audit_detector.py` | `Subject-01-AWS-CloudHSM-User-Guide` | CloudTrail Destructive CloudHSM API Event Detector (`CloudTrail, DeleteCluster, DeleteBackup, DeleteHsm, EventBridge, SIEM`) | `Subject-01 -> Notes [141, 143, 148]` |
 | `code_20_cloudhsm_resource_tagging_cost_control.py` | `Subject-01-AWS-CloudHSM-User-Guide` | CloudHSM Mandatory Tagging & Idle Cluster Cost Control (`TagResource, ListTags, Cost Optimization, Scale-to-Zero, Governance`) | `Subject-01 -> Notes [142, 145, 149]` |
+
+### Pillar-03: Container Security & Cryptographic Key Management — Subject-02 (AWS KMS Developer Guide)
+| Code | Topic | Linked Notes | Keywords |
+| :--- | :--- | :--- | :--- |
+| `code_01_symmetric_cmk_policy_guard.py` | Symmetric CMK & Key Policy Guard | `` | SYMMETRIC_DEFAULT, PutKeyPolicy, Separation of Duties |
+| `code_02_envelope_encryption_data_key.py` | Envelope Encryption & Memory Wipe | `` | GenerateDataKey, AES-256-GCM, Memory Hygiene |
+| `code_03_vpc_endpoint_via_service_guard.py` | VPC Endpoint & kms:ViaService Guard | `` | PrivateLink, aws:SourceVpce, PrivateDnsEnabled |
+| `code_04_org_rcp_data_perimeter_guard.py` | Org Data Perimeter & RCP Guard | `` | Resource Control Policy, aws:PrincipalOrgID |
+| `code_05_cross_account_ram_policy_guard.py` | Cross-Account & AWS RAM Policy Guard | `[29, 30, 31, 31A, 35]` | AWS_RAM, kms:PolicyName, ResourceOwners SHARED |
+| `code_06_scoped_grants_service_principal.py` | Scoped Grants & Service Principal | `` | CreateGrant, GranteeServicePrincipal, SourceArn |
+| `code_07_encryption_context_subset_guard.py` | Encryption Context Subset Guard | `` | EncryptionContext, kms:EncryptionContextKeys |
+| `code_08_abac_tag_alias_access_guard.py` | ABAC Tag & Alias Access Guard | `` | aws:ResourceTag, kms:ResourceAliases, UpdateAlias |
+| `code_09_asymmetric_ecc_rsa_signing_guard.py` | Asymmetric ECC P-384 Signing Guard | `` | ECC_NIST_P384, ECDSA_SHA_384, Sign, Verify |
+| `code_10_post_quantum_ml_kem_dsa_guard.py` | Post-Quantum ML-KEM-1024 Guard | `` | ML_KEM_1024, Encapsulate, Decapsulate, PQC |
+| `code_11_hmac_mac_token_integrity_guard.py` | HMAC-512 Token Integrity Guard | `` | HMAC_512, GenerateMac, VerifyMac, JWT Integrity |
+| `code_12_multi_region_replica_governance.py` | Multi-Region Replica Governance | `` | mrk-, ReplicateKey, kms:ReplicaRegion |
+| `code_13_multi_region_primary_failover.py` | Multi-Region Primary Failover | `` | UpdatePrimaryRegion, kms:PrimaryRegion, DR |
+| `code_14_byok_wrap_import_material_guard.py` | BYOK Wrap & Import Material Guard | `` | BYOK, Origin EXTERNAL, RSA_AES_KEY_WRAP_SHA_256 |
+| `code_15_byok_expiration_emergency_purge.py` | BYOK Expiration & Emergency Purge | `` | DeleteImportedKeyMaterial, ValidTo, PendingImport |
+| `code_16_automatic_ondemand_key_rotation.py` | Automatic & On-Demand Key Rotation | `` | EnableKeyRotation, RotateKeyOnDemand, 180-Day Cap |
+| `code_17_cloudhsm_custom_key_store_guard.py` | CloudHSM Custom Key Store Guard | `` | AWS_CLOUDHSM, ConnectCustomKeyStore, SDK 5 |
+| `code_18_external_key_store_xks_guard.py` | External Key Store (XKS) Guard | `` | EXTERNAL_KEY_STORE, VPC_ENDPOINT_SERVICE, SigV4 |
+| `code_19_nitro_enclave_tpm_attestation_guard.py` | Nitro Enclave & TPM PCR0 Guard | `` | Nitro Enclaves, PCR0, RecipientAttestation |
+| `code_20_idle_key_safe_deletion_guard.py` | Idle Key Safe Deletion Guard | `` | ScheduleKeyDeletion, 30-Day Window, DisableKey |
+| `code_21_cloudtrail_kms_tampering_alarm.py` | CloudTrail KMS Tampering Alarm | `` | CloudTrail, PutMetricFilter, PutKeyPolicy Alert |
+| `code_22_cloudwatch_xks_latency_cert_guard.py` | CloudWatch XKS Latency & Cert Guard | `` | XksProxyLatency, TLS Cert Expiry, CloudWatch |
