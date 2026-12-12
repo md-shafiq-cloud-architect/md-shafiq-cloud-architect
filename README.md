@@ -858,3 +858,6 @@
 - **code_18_fms_waf_retrofit_policy_guard.py** — AWS Firewall Manager WAFv2 Policy, PREFM/POSTFM Ordering & Retrofit Guard | *Keywords:* PutPolicy WAFV2, PREFMManaged, POSTFMManaged, RETROFIT_EXISTING, optimizeUnassociatedWebACL | *Subject-03 -> Notes [63, 64, 65, 67, 68]*
 - **code_19_fms_sg_nacl_network_firewall.py** — Firewall Manager VPC Security Group, NACL (FMManaged) & /28 Network Firewall Guard | *Keywords:* Security Group Usage Audit, NACL Rule 1-32766, Network Firewall /28 Subnet, Asymmetric Routing | *Subject-03 -> Notes [64, 65, 67, 69, 70]*
 - **code_20_fms_confused_deputy_iam_audit.py** — Cross-Service Confused Deputy Prevention (aws:SourceArn/SourceAccount) & FMS IAM Audit | *Keywords:* Confused Deputy Prevention, aws:SourceArn, aws:SourceAccount, AWSServiceRoleForFMS, PutNotificationChannel | *Subject-03 -> Notes [38, 39, 68, 72, 73, 75]*
+
+### Pillar 02 — Automated DevSecOps & Infrastructure as Code (IaC)
+- **[Subject-03-AWS-CLI-Command-Reference (24 Verified Guards)](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-IaC/tree/main/Subject-03-AWS-CLI-Command-Reference)** — `Linked PDF Serials: Subject-03 -> Notes [1..12] (Updated: [5, 11, 12])` | Keywords: `IAM, KMS, SecretsManager, GuardDuty, SecurityHub, Macie2, Inspector2, CloudTrail, Config, NetworkFirewall, WAFv2, SSO-Admin`
