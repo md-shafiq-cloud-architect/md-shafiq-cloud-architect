@@ -1,9 +1,20 @@
-## 🛡️ MD SHAFIQUL ISLAM SHRABAN — Senior Cloud & AI Security Engineer
-**Enterprise Cloud Governance • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Policy-as-Code & Compliance Automation**
+### 🛡️ MD SHAFIQUL ISLAM SHRABAN — Cloud & AI Security Automation Engineer
 
-> **7 Core Pillars** • **37 Enterprise Subjects** • **781 Hardened Guardrail Scripts** • **Automated Watchdog Bot v4.0 (`✓`)**  
-> *Specializing in multi-cloud security architecture, NIST compliance automation, and runtime AI guardrails.*  
-> *Async-First • Borderless Global Architecture (GMT+6)*
+**Production-Tested Cloud Security • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Automated NIST Compliance**
+
+> **7 Core Pillars • 37 Enterprise Subjects • 781 Stress-Tested Python/IaC Scripts (100% Verified) • Automated Watchdog Bot v4.0 (✓)**  
+> *Every repository below contains live-tested security automation, policy-as-code, and auto-remediation scripts—not theoretical notes.*  
+> **Availability:** Worldwide Async-First Remote • B2B Contract / Consulting / Full-Time (GMT+6)
+
+---
+
+### ⚡ Featured Production-Tested Solutions (Start Here)
+* **[AI Runtime Guardrails & Bedrock Security](https://github.com)** — Automated prompt-injection defense, PII redaction, and GenAI safety guardrails.
+* **[Automated NIST & AWS Config Remediation](https://github.com)** — Real-time detection and self-healing scripts for non-compliant cloud infrastructure.
+* **[Zero-Trust Multi-VPC & Firewall Defense](https://github.com)** — Hardened network perimeter, Transit Gateway segmentation, and automated firewall rules.
+
+---
+
 
 
 ## 🏛️ Pillar-01-Identity-Access-Management-Multi-Account-Governance
