@@ -7,13 +7,12 @@
 > **Availability:** Worldwide Async-First Remote • B2B Contract / Consulting / Full-Time (GMT+6)
 
 ---
-
 ### ⚡ Featured Production-Tested Solutions (Start Here)
 * **[AI Runtime Guardrails & Bedrock Security](https://github.com)** — Automated prompt-injection defense, PII redaction, and GenAI safety guardrails.
 * **[Automated NIST & AWS Config Remediation](https://github.com)** — Real-time detection and self-healing scripts for non-compliant cloud infrastructure.
 * **[Zero-Trust Multi-VPC & Firewall Defense](https://github.com)** — Hardened network perimeter, Transit Gateway segmentation, and automated firewall rules.
+* 
 
-...
 
 
 
