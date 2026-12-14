@@ -1,10 +1,10 @@
-# 🛡️ MD SHAFIQUL ISLAM SHRABAN — Principal Cloud & AI Security Architect
-**Multi-Cloud Zero-Trust Architecture • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Policy-as-Code & DevSecOps**
+## 🛡️ MD SHAFIQUL ISLAM SHRABAN — Senior Cloud & AI Security Engineer
+**Enterprise Cloud Governance • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Policy-as-Code & Compliance Automation**
 
-> **7 Core Pillars** • **37 Deep-Dive Subjects** • **781 Hardened Scripts** • **Automated Watchdog Bot v4.0 (`✓`)**  
+> **7 Core Pillars** • **37 Enterprise Subjects** • **781 Hardened Guardrail Scripts** • **Automated Watchdog Bot v4.0 (`✓`)**  
+> *Specializing in multi-cloud security architecture, NIST compliance automation, and runtime AI guardrails.*  
 > *Async-First • Borderless Global Architecture (GMT+6)*
 
----
 
 ## 🏛️ Pillar-01-Identity-Access-Management-Multi-Account-Governance
 
