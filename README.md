@@ -13,7 +13,7 @@
 * **[Automated NIST & AWS Config Remediation](https://github.com)** — Real-time detection and self-healing scripts for non-compliant cloud infrastructure.
 * **[Zero-Trust Multi-VPC & Firewall Defense](https://github.com)** — Hardened network perimeter, Transit Gateway segmentation, and automated firewall rules.
 
----
+...
 
 
 
