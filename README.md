@@ -64,17 +64,17 @@
 - **[Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper)**
 - **[Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock)**
 
-## 🏛️ Pillar-05-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security
+## 🏛️ Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security
 > *Working Code:* Google Cloud SAIF AI security controls, automated posture validation & compliance scripts.
 
-- **[Subject-01-Google-Cloud-Security-Best-Practices-Center](https://github.com/md-shafiq-cloud-architect/Pillar-05-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Google-Cloud-Security-Best-Practices-Center)**
-- **[Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-05-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar)**
-- **[Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud](https://github.com/md-shafiq-cloud-architect/Pillar-05-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud)**
+- **[Subject-01-Google-Cloud-Security-Best-Practices-Center](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Google-Cloud-Security-Best-Practices-Center)**
+- **[Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar)**
+- **[Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud)**
 
-## 🏛️ Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security
+## 🏛️ Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security
 > *Working Code:* Azure Landing Zone security automation, Cloud Security Benchmark checks & Azure OpenAI guardrails.
 
-- **[Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security](https://github.com/md-shafiq-cloud-architect/Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security)**
-- **[Subject-02-Microsoft-Cloud-Security-Benchmark](https://github.com/md-shafiq-cloud-architect/Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Microsoft-Cloud-Security-Benchmark)**
-- **[Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar)**
-- **[Subject-04-Microsoft-Azure-AI-Security-and-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-05-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-Microsoft-Azure-AI-Security-and-Governance)**
+- **[Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security)**
+- **[Subject-02-Microsoft-Cloud-Security-Benchmark](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Microsoft-Cloud-Security-Benchmark)**
+- **[Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar)**
+- **[Subject-04-Microsoft-Azure-AI-Security-and-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-Microsoft-Azure-AI-Security-and-Governance)**
