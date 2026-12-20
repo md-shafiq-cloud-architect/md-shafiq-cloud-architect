@@ -94,3 +94,24 @@
 ### Pillar-08 | Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 (`code_01` – `code_15`)
 - **Linked Notes:** `Subject-03 -> Notes [1, 2]`
 - **Keywords:** `FinCEN FIN-2018-G001, 31 CFR 1010.230, FIN-2026-R001, Beneficial Ownership, Control Prong, CTR, CIP, SSN, BOI`
+
+| `Pillar-13` | `Subject-01` | `code_01_root_lock_and_sudo_rs_guard.py` | `[1]` | Root Account Lock & sudo-rs Guard |
+| `Pillar-13` | `Subject-01` | `code_02_local_user_uid_and_home_guard.py` | `[1]` | Local User UID & Home 0750 Guard |
+| `Pillar-13` | `Subject-01` | `code_03_pam_password_and_aging_guard.py` | `[1]` | PAM Password Length & Aging Guard |
+| `Pillar-13` | `Subject-01` | `code_04_ufw_firewall_and_port_guard.py` | `[2]` | UFW Firewall & SSH CIDR Guard |
+| `Pillar-13` | `Subject-01` | `code_05_ip_masquerading_and_nat_guard.py` | `[2]` | IP Masquerading & NAT Gateway Guard |
+| `Pillar-13` | `Subject-01` | `code_06_apparmor_profile_enforcement_guard.py` | `[3]` | AppArmor MAC Enforcement Guard |
+| `Pillar-13` | `Subject-01` | `code_07_auditd_immutable_rules_guard.py` | `[4]` | auditd Immutable Rules (-e 2) Guard |
+| `Pillar-13` | `Subject-01` | `code_08_sssd_ldap_tls_auth_guard.py` | `[5]` | SSSD LDAP START_TLS & 0600 Guard |
+| `Pillar-13` | `Subject-01` | `code_09_smartcard_pkcs11_pam_guard.py` | `[6]` | Smart Card PKCS#11 & pam_sss Guard |
+| `Pillar-13` | `Subject-01` | `code_10_openssh_hardening_and_pq_guard.py` | `[1, 7]` | OpenSSH 10.2 & Post-Quantum KEX Guard |
+| `Pillar-13` | `Subject-01` | `code_11_certbot_tls_and_renewal_guard.py` | `[8]` | Let's Encrypt Certbot TLS Renewal Guard |
+| `Pillar-13` | `Subject-01` | `code_12_private_ca_and_trust_store_guard.py` | `[8]` | Manual OpenSSL CA & Trust Store Guard |
+| `Pillar-13` | `Subject-01` | `code_13_openvpn_pki_and_tls_crypt_guard.py` | `[9]` | OpenVPN Easy-RSA PKI & tls-crypt Guard |
+| `Pillar-13` | `Subject-01` | `code_14_wireguard_psk_and_key_leak_guard.py` | `[10, 11]` | WireGuard PreSharedKey & Split-Key Guard |
+| `Pillar-13` | `Subject-01` | `code_15_ubuntu_pro_esm_and_livepatch_guard.py` | `[12]` | Ubuntu Pro ESM & Livepatch Guard |
+| `Pillar-13` | `Subject-01` | `code_16_dnssec_and_crypto_policy_guard.py` | `[13]` | DNSSEC & Cryptographic Libraries Guard |
+| `Pillar-13` | `Subject-01` | `code_17_kernel_sysctl_and_trust_zone_guard.py` | `[13]` | Kernel SYN Cookies, ASLR & Yama Guard |
+| `Pillar-13` | `Subject-01` | `code_18_console_sysrq_and_grub_lock_guard.py` | `[14]` | Physical Console, SysRq & GRUB Lock Guard |
+| `Pillar-13` | `Subject-01` | `code_19_tpm_luks_fde_and_recovery_guard.py` | `[13, 15]` | TPM 2.0 LUKS FDE & Recovery Key Guard |
+| `Pillar-13` | `Subject-01` | `code_20_kerberos_kdc_and_ticket_guard.py` | `[13, 16]` | Kerberos KDC Realm & TGT Lifetime Guard |
