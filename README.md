@@ -178,3 +178,24 @@
 | `Pillar-16` | `Subject-01` | `code_18_sentinel_policy_as_code_guard.py` | `[1]` | HashiCorp Sentinel Hard-Mandatory Policy Guard |
 | `Pillar-16` | `Subject-01` | `code_19_opa_rego_policy_enforcement_guard.py` | `[1]` | Open Policy Agent (OPA) Rego Plan Evaluation Guard |
 | `Pillar-16` | `Subject-01` | `code_20_hcp_run_tasks_pre_apply_gate_guard.py` | `[1]` | HCP Terraform Run Tasks Pre-Apply Scanner Guard |
+
+| `Pillar-17` | `Subject-01` | `code_01_ir_policy_authority_and_playbook_guard.py` | `[1, 2, 5]` | IR Policy Authority & CISA Playbook Guard |
+| `Pillar-17` | `Subject-01` | `code_02_breach_notification_and_ai_risk_guard.py` | `[2]` | Regulatory Breach Law & AI Risk Integration Guard |
+| `Pillar-17` | `Subject-01` | `code_03_supply_chain_scrm_and_csp_nda_guard.py` | `[2, 3]` | Supply Chain Incident Clause & MSSP/CSP NDA Guard |
+| `Pillar-17` | `Subject-01` | `code_04_automated_asset_and_shadow_it_guard.py` | `[3]` | Automated Asset Inventory & Shadow IT Guard |
+| `Pillar-17` | `Subject-01` | `code_05_cti_threat_hunting_and_risk_response_guard.py` | `[3]` | CTI Ingestion, Threat Hunting & Risk Response Guard |
+| `Pillar-17` | `Subject-01` | `code_06_continuous_lessons_learned_and_bcp_guard.py` | `[2, 3]` | Continuous Improvement (ID.IM) & BCP Alignment Guard |
+| `Pillar-17` | `Subject-01` | `code_07_backup_integrity_and_ssdf_protection_guard.py` | `[3, 5]` | Tested Immutable Backups & SSDF Protection Guard |
+| `Pillar-17` | `Subject-01` | `code_08_continuous_monitoring_and_false_positive_guard.py` | `[3, 4]` | Continuous Monitoring & Alert Tuning Guard |
+| `Pillar-17` | `Subject-01` | `code_09_rogue_wifi_physical_and_deception_guard.py` | `[4]` | Rogue Wireless, Physical & Deception Trap Guard |
+| `Pillar-17` | `Subject-01` | `code_10_siem_soar_log_correlation_guard.py` | `[4, 5]` | Centralized SIEM/SOAR Correlation & SOC Routing Guard |
+| `Pillar-17` | `Subject-01` | `code_11_formal_incident_declaration_threshold_guard.py` | `[1, 4]` | Formal Incident Declaration & Blast Radius Guard |
+| `Pillar-17` | `Subject-01` | `code_12_risk_based_incident_triage_guard.py` | `[4]` | Risk-Based Incident Triage & Lead Assignment Guard |
+| `Pillar-17` | `Subject-01` | `code_13_ransomware_triage_and_escalation_guard.py` | `[4]` | Ransomware/Breach Categorization & Escalation Guard |
+| `Pillar-17` | `Subject-01` | `code_14_forensic_chain_of_custody_sp800_86_guard.py` | `[4]` | Digital Forensics Chain of Custody & Lateral Sweep Guard |
+| `Pillar-17` | `Subject-01` | `code_15_legal_hold_and_sandbox_risk_guard.py` | `[4]` | Legal Review & Adversary Sandbox Liability Guard |
+| `Pillar-17` | `Subject-01` | `code_16_regulatory_and_isac_ttp_sharing_guard.py` | `[4]` | Regulatory Breach Notice, ISAC Sharing & HR Guard |
+| `Pillar-17` | `Subject-01` | `code_17_endpoint_containment_and_eradication_guard.py` | `[4]` | Endpoint Network Quarantine & Eradication Guard |
+| `Pillar-17` | `Subject-01` | `code_18_clean_backup_recovery_and_validation_guard.py` | `[4, 5]` | Clean Backup Malware Verification & Restore Guard |
+| `Pillar-17` | `Subject-01` | `code_19_root_cause_closure_and_aar_guard.py` | `[5]` | Root Cause Remediation & After-Action Report Guard |
+| `Pillar-17` | `Subject-01` | `code_20_recovery_stakeholder_and_public_comms_guard.py` | `[5]` | Recovery Stakeholder & Public Breach Comms Guard |
