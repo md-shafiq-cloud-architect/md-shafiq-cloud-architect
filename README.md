@@ -78,3 +78,7 @@
 - **[Subject-02-Microsoft-Cloud-Security-Benchmark](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Microsoft-Cloud-Security-Benchmark)**
 - **[Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar)**
 - **[Subject-04-Microsoft-Azure-AI-Security-and-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-Microsoft-Azure-AI-Security-and-Governance)**
+
+### Pillar-01 | Subject-03-FATF-Digital-Identity-eKYC (`code_01` – `code_15`)
+- **Linked Notes:** `Subject-03 -> Notes [1, 2, 3, 4, 5]`
+- **Keywords:** `FATF Digital ID, NIST SP 800-63-4, eIDAS 2.0, EUDI Wallet, GOV.UK Wallet, FIDO2, Tiered CDD`
