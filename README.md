@@ -241,3 +241,24 @@
 | `Pillar-19` | `Subject-01` | `code_18_retrieval_jamming_and_semantic_cache_guard.py` | `[5, 7]` | Retrieval Jamming & Semantic Cache Isolation Guard |
 | `Pillar-19` | `Subject-01` | `code_19_improper_output_sqli_xss_ansi_guard.py` | `[5, 6, 8, 11]` | Improper Output Handling (SQLi, XSS & ANSI Escape) Guard |
 | `Pillar-19` | `Subject-01` | `code_20_markdown_exfiltration_and_aivss_score_guard.py` | `[2, 5, 10, 11]` | Markdown Image Exfiltration & OWASP AIVSS Gate Guard |
+
+| `Pillar-20` | `Subject-01` | `code_01_slsa_build_l1_provenance_exists_guard.py` | `[1, 4, 5]` | SLSA Build Level 1 Provenance & Subject Digest Guard |
+| `Pillar-20` | `Subject-01` | `code_02_slsa_build_l2_authentic_hosted_guard.py` | `[1, 4]` | SLSA Build Level 2 Authentic & Hosted Builder Guard |
+| `Pillar-20` | `Subject-01` | `code_03_slsa_build_l3_unforgeable_vault_guard.py` | `[1, 4]` | SLSA Build Level 3 Unforgeable Vaulted Signing Key Guard |
+| `Pillar-20` | `Subject-01` | `code_04_slsa_build_l3_ephemeral_isolation_guard.py` | `[1, 4]` | SLSA Build Level 3 Ephemeral & Cache Isolation Guard |
+| `Pillar-20` | `Subject-01` | `code_05_producer_consistent_build_distribute_guard.py` | `[1, 2]` | Producer Consistent Build Config & Distribution Guard |
+| `Pillar-20` | `Subject-01` | `code_06_verifier_root_of_trust_digest_guard.py` | `[2, 5]` | Verifier Step 1 Root-of-Trust & PredicateType Guard |
+| `Pillar-20` | `Subject-01` | `code_07_verifier_expectations_and_params_guard.py` | `[2, 4, 5]` | Verifier Step 2 Canonical Source & Parameter Guard |
+| `Pillar-20` | `Subject-01` | `code_08_recursive_transitive_dependency_guard.py` | `[2, 4, 6]` | Step 3 Recursive Dependency & VSA Caching Guard |
+| `Pillar-20` | `Subject-01` | `code_09_source_l1_l2_immutable_history_guard.py` | `[3, 4]` | SLSA Source Track L1–L2 Immutable History Guard |
+| `Pillar-20` | `Subject-01` | `code_10_source_l3_l4_two_party_review_guard.py` | `[3, 4]` | SLSA Source Track L3–L4 Two-Party Human Review Guard |
+| `Pillar-20` | `Subject-01` | `code_11_source_vsa_and_revision_verify_guard.py` | `[3, 6]` | Source Verification Summary Attestation (Source VSA) Guard |
+| `Pillar-20` | `Subject-01` | `code_12_commit_graph_and_rule_evasion_guard.py` | `[3, 4]` | Commit Graph Attack & Rule-Bypass Prevention Guard |
+| `Pillar-20` | `Subject-01` | `code_13_build_cache_poisoning_and_fork_guard.py` | `[1, 4]` | Build Cache Poisoning & External Fork Blocker Guard |
+| `Pillar-20` | `Subject-01` | `code_14_dependency_confusion_and_sha256_guard.py` | `[4]` | Dependency Confusion Namespace & SHA-256 Collision Guard |
+| `Pillar-20` | `Subject-01` | `code_15_intoto_provenance_v1_schema_guard.py` | `[5]` | in-toto Statement v1 & SLSA Provenance v1 Schema Guard |
+| `Pillar-20` | `Subject-01` | `code_16_build_definition_and_run_details_guard.py` | `[5]` | SLSA buildDefinition & runDetails Metadata Guard |
+| `Pillar-20` | `Subject-01` | `code_17_provenance_extension_monotonic_guard.py` | `[5]` | Provenance Extension Fields & Monotonic Principle Guard |
+| `Pillar-20` | `Subject-01` | `code_18_vsa_predicate_v1_schema_guard.py` | `[6]` | Verification Summary Attestation (VSA v1) Schema Guard |
+| `Pillar-20` | `Subject-01` | `code_19_vsa_seven_step_consumer_verify_guard.py` | `[4, 6]` | Consumer 7-Step VSA & resourceUri Binding Guard |
+| `Pillar-20` | `Subject-01` | `code_20_sigstore_oidc_rekor_transparency_guard.py` | `[2, 5]` | Sigstore Fulcio Keyless OIDC & Rekor Transparency Guard |
