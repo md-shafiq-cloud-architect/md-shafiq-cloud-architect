@@ -82,3 +82,7 @@
 ### Pillar-01 | Subject-03-FATF-Digital-Identity-eKYC (`code_01` – `code_15`)
 - **Linked Notes:** `Subject-03 -> Notes [1, 2, 3, 4, 5]`
 - **Keywords:** `FATF Digital ID, NIST SP 800-63-4, eIDAS 2.0, EUDI Wallet, GOV.UK Wallet, FIDO2, Tiered CDD`
+
+### Pillar-08 | Subject-01-FATF-Digital-Identity-eKYC (`code_01` – `code_15`)
+- **Linked Notes:** `Subject-01 -> Notes [1, 2, 3, 4, 5]`
+- **Keywords:** `FATF Digital ID, CDD, eKYC, NIST SP 800-63-4, eIDAS 2.0, EUDI Wallet, GOV.UK Wallet`
