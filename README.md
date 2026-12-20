@@ -220,3 +220,24 @@
 | `Pillar-18` | `Subject-01` | `code_18_eradication_and_close_account_guard.py` | `[3, 9]` | Eradication, Golden AMI Rebuild & CloseAccount Guard |
 | `Pillar-18` | `Subject-01` | `code_19_ir_six_latency_metrics_guard.py` | `[4, 7]` | AWS 6 IR Latency Metrics (MTTA, MTTC, Dwell Time) Guard |
 | `Pillar-18` | `Subject-01` | `code_20_simulation_tier_and_aar_guard.py` | `[2, 4]` | Tabletop/Purple/Red Team Simulation & AAR Guard |
+
+| `Pillar-19` | `Subject-01` | `code_01_direct_and_unicode_prompt_injection_guard.py` | `[1, 2, 8]` | Direct Prompt Injection & Unicode Byte Smuggling Guard |
+| `Pillar-19` | `Subject-01` | `code_02_indirect_rag_and_multimodal_injection_guard.py` | `[2]` | Indirect RAG & Multimodal Steganography Guard |
+| `Pillar-19` | `Subject-01` | `code_03_agentic_rule_of_two_and_mcp_pin_guard.py` | `[2, 6, 11]` | Agentic 'Rule of Two' & MCP Server Pinning Guard |
+| `Pillar-19` | `Subject-01` | `code_04_pii_redaction_and_no_train_policy_guard.py` | `[2, 3, 8]` | Tier-1 ML PII Classifier & Zero-Retention Guard |
+| `Pillar-19` | `Subject-01` | `code_05_reasoning_trace_and_kv_cache_isolation_guard.py` | `[2, 3]` | Tier-2 Reasoning Trace & KV-Cache Side-Channel Guard |
+| `Pillar-19` | `Subject-01` | `code_06_confidential_llm_tee_and_erasure_guard.py` | `[2, 9]` | Tier-3 Confidential Compute TEE & Verifiable Erasure Guard |
+| `Pillar-19` | `Subject-01` | `code_07_excessive_agency_schema_and_hitl_guard.py` | `[1, 3, 6, 8]` | Excessive Agency No-Shell & Human-in-the-Loop Guard |
+| `Pillar-19` | `Subject-01` | `code_08_oauth_complete_mediation_and_breaker_guard.py` | `[3, 6]` | User-Scoped OAuth Mediation & Tool Circuit Breaker Guard |
+| `Pillar-19` | `Subject-01` | `code_09_ml_bom_sigstore_and_pickle_ban_guard.py` | `[3, 4, 8]` | CycloneDX ML-BOM, Sigstore & SafeTensors Guard |
+| `Pillar-19` | `Subject-01` | `code_10_slopsquatting_and_lora_merge_audit_guard.py` | `[3, 4]` | AI 'Slopsquatting' Blocker & LoRA/GGUF Merge Audit Guard |
+| `Pillar-19` | `Subject-01` | `code_11_data_poisoning_dvc_and_sleeper_probe_guard.py` | `[4, 8]` | Data Poisoning DVC Provenance & Sleeper-Agent Probe Guard |
+| `Pillar-19` | `Subject-01` | `code_12_rag_source_scoring_and_grounding_guard.py` | `[4, 7]` | RAG Trust Boundary Source Scoring & Chat Template Guard |
+| `Pillar-19` | `Subject-01` | `code_13_unbounded_consumption_dow_and_token_cap_guard.py` | `[4, 8]` | Denial of Wallet (DoW) Hard Budget & Token Rate-Limit Guard |
+| `Pillar-19` | `Subject-01` | `code_14_reasoning_loop_and_sponge_input_guard.py` | `[4, 11]` | Reasoning-Token Loop Cap & Sponge Input Scanner Guard |
+| `Pillar-19` | `Subject-01` | `code_15_misinformation_claim_check_act_guard.py` | `[4, 5, 8, 9]` | Misinformation 'Claim-Check-Act' Grounding Guard |
+| `Pillar-19` | `Subject-01` | `code_16_hidden_context_and_zero_secret_prompt_guard.py` | `[1, 5, 8]` | Hidden Context Exposure & Zero-Secret System Prompt Guard |
+| `Pillar-19` | `Subject-01` | `code_17_vector_tenant_acl_and_inversion_guard.py` | `[5, 7, 8]` | Vector Store Tenant ACL & Embedding Inversion Guard |
+| `Pillar-19` | `Subject-01` | `code_18_retrieval_jamming_and_semantic_cache_guard.py` | `[5, 7]` | Retrieval Jamming & Semantic Cache Isolation Guard |
+| `Pillar-19` | `Subject-01` | `code_19_improper_output_sqli_xss_ansi_guard.py` | `[5, 6, 8, 11]` | Improper Output Handling (SQLi, XSS & ANSI Escape) Guard |
+| `Pillar-19` | `Subject-01` | `code_20_markdown_exfiltration_and_aivss_score_guard.py` | `[2, 5, 10, 11]` | Markdown Image Exfiltration & OWASP AIVSS Gate Guard |
