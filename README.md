@@ -86,3 +86,7 @@
 ### Pillar-08 | Subject-01-FATF-Digital-Identity-eKYC (`code_01` – `code_15`)
 - **Linked Notes:** `Subject-01 -> Notes [1, 2, 3, 4, 5]`
 - **Keywords:** `FATF Digital ID, CDD, eKYC, NIST SP 800-63-4, eIDAS 2.0, EUDI Wallet, GOV.UK Wallet`
+
+### Pillar-08 | Subject-02-FATF-Politically-Exposed-Persons-PEPs (`code_01` – `code_15`)
+- **Linked Notes:** `Subject-02 -> Notes [1, 2, 3]`
+- **Keywords:** `FATF PEPs, Rec 12, Rec 22, UNCAC Art 52, EU AMLR 2024, BFIU, Wolfsberg PEP, Beneficial Owner, SoW, SoF`
