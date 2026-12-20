@@ -115,3 +115,24 @@
 | `Pillar-13` | `Subject-01` | `code_18_console_sysrq_and_grub_lock_guard.py` | `[14]` | Physical Console, SysRq & GRUB Lock Guard |
 | `Pillar-13` | `Subject-01` | `code_19_tpm_luks_fde_and_recovery_guard.py` | `[13, 15]` | TPM 2.0 LUKS FDE & Recovery Key Guard |
 | `Pillar-13` | `Subject-01` | `code_20_kerberos_kdc_and_ticket_guard.py` | `[13, 16]` | Kerberos KDC Realm & TGT Lifetime Guard |
+
+| `Pillar-14` | `Subject-01` | `code_01_container_specific_host_os_guard.py` | `[1, 2, 4]` | Container-Specific Immutable Host OS Guard |
+| `Pillar-14` | `Subject-01` | `code_02_workload_sensitivity_isolation_guard.py` | `[1, 3, 4]` | Kernel-Level Workload Sensitivity Isolation Guard |
+| `Pillar-14` | `Subject-01` | `code_03_image_cvss_vulnerability_gate_guard.py` | `[1, 3, 4, 5]` | CI/CD Container Image CVSS Quality Gate Guard |
+| `Pillar-14` | `Subject-01` | `code_04_image_non_root_and_no_ssh_guard.py` | `[3, 4]` | Non-Root Container User & No-SSH Guard |
+| `Pillar-14` | `Subject-01` | `code_05_image_cleartext_secrets_and_fips_guard.py` | `[3, 4]` | Cleartext Secrets & FIPS 140-3 Vault Guard |
+| `Pillar-14` | `Subject-01` | `code_06_image_cosign_signature_and_sbom_guard.py` | `[3, 4, 5]` | Sigstore Cosign Signature & SBOM Guard |
+| `Pillar-14` | `Subject-01` | `code_07_registry_tls_and_rbac_guard.py` | `[3, 4]` | Container Registry TLS & RBAC Guard |
+| `Pillar-14` | `Subject-01` | `code_08_registry_stale_image_and_tag_guard.py` | `[3, 4]` | Registry Stale Image & ':latest' Tag Blocker |
+| `Pillar-14` | `Subject-01` | `code_09_orchestrator_least_privilege_rbac_guard.py` | `[3, 4]` | Orchestrator Least-Privilege RBAC Guard |
+| `Pillar-14` | `Subject-01` | `code_10_orchestrator_mfa_sso_and_at_rest_guard.py` | `[3, 4]` | Cluster Admin MFA/SSO & Storage Encryption Guard |
+| `Pillar-14` | `Subject-01` | `code_11_overlay_network_segmentation_guard.py` | `[2, 3, 4]` | Overlay Network Segmentation & Tier Isolation Guard |
+| `Pillar-14` | `Subject-01` | `code_12_orchestrator_node_mtls_trust_guard.py` | `[3, 4]` | Orchestrator Node mTLS & Enrollment Trust Guard |
+| `Pillar-14` | `Subject-01` | `code_13_container_runtime_cve_and_escape_guard.py` | `[2, 3, 4, 5]` | OCI Container Runtime CVE & Escape Prevention Guard |
+| `Pillar-14` | `Subject-01` | `code_14_container_egress_dynamic_firewall_guard.py` | `[3, 4, 5]` | Container-Aware Dynamic Egress Firewall Guard |
+| `Pillar-14` | `Subject-01` | `code_15_privileged_mode_and_host_mount_guard.py` | `[3, 4]` | Privileged Container & Sensitive HostPath Blocker |
+| `Pillar-14` | `Subject-01` | `code_16_seccomp_mac_and_cap_drop_guard.py` | `[2, 4, 5]` | seccomp Syscall, MAC & CAP_DROP ALL Guard |
+| `Pillar-14` | `Subject-01` | `code_17_readonly_rootfs_and_malware_guard.py` | `[1, 3, 4]` | Read-Only RootFS & Runtime Behavioral Defense Guard |
+| `Pillar-14` | `Subject-01` | `code_18_rogue_container_and_namespace_guard.py` | `[2, 3, 4]` | Rogue Container & Cgroups Resource Quota Guard |
+| `Pillar-14` | `Subject-01` | `code_19_tpm_measured_boot_attestation_guard.py` | `[1, 5]` | Hardware TPM Measured Boot & Attestation Guard |
+| `Pillar-14` | `Subject-01` | `code_20_container_lifecycle_forensics_guard.py` | `[5, 6]` | Container SDLC Forensics & Key Revocation Guard |
