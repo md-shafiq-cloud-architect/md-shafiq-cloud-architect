@@ -199,3 +199,24 @@
 | `Pillar-17` | `Subject-01` | `code_18_clean_backup_recovery_and_validation_guard.py` | `[4, 5]` | Clean Backup Malware Verification & Restore Guard |
 | `Pillar-17` | `Subject-01` | `code_19_root_cause_closure_and_aar_guard.py` | `[5]` | Root Cause Remediation & After-Action Report Guard |
 | `Pillar-17` | `Subject-01` | `code_20_recovery_stakeholder_and_public_comms_guard.py` | `[5]` | Recovery Stakeholder & Public Breach Comms Guard |
+
+| `Pillar-18` | `Subject-01` | `code_01_security_and_forensics_ou_isolation_guard.py` | `[1, 2]` | Security OU & Forensics OU Isolation Guard |
+| `Pillar-18` | `Subject-01` | `code_02_ir_tagging_and_distribution_contact_guard.py` | `[2, 10, 14]` | Alternate Distribution Contacts & No-PII Tagging Guard |
+| `Pillar-18` | `Subject-01` | `code_03_basic_logging_trifecta_and_retention_guard.py` | `[2, 4, 8]` | Basic Logging Trifecta & Retention Guard |
+| `Pillar-18` | `Subject-01` | `code_04_inactive_region_guardduty_and_sh_guard.py` | `[5, 6, 9]` | All-Region (Including Inactive) GuardDuty & Security Hub Guard |
+| `Pillar-18` | `Subject-01` | `code_05_delegated_admin_and_slr_onboarding_guard.py` | `[6, 7, 10, 13]` | Delegated Admin & Security-IR Service-Linked Roles Guard |
+| `Pillar-18` | `Subject-01` | `code_06_ir_team_and_case_watcher_limit_guard.py` | `[6, 8, 10]` | IR Team (2–10 Members) & Case Watcher Quota Guard |
+| `Pillar-18` | `Subject-01` | `code_07_known_good_suppression_and_archive_guard.py` | `[6, 7, 9]` | Known-Good Scanner & SIRTriage Auto-Archiving Guard |
+| `Pillar-18` | `Subject-01` | `code_08_ec2_triage_ssm_and_supported_os_guard.py` | `[6, 7, 16]` | EC2 Triage SSM Agent & Supported OS Guard |
+| `Pillar-18` | `Subject-01` | `code_09_ec2_memory_before_stop_forensic_guard.py` | `[3, 4]` | 8-Step EC2 Forensic Capture (Memory Before Stop) Guard |
+| `Pillar-18` | `Subject-01` | `code_10_source_containment_sg_waf_s3_guard.py` | `[3, 9]` | Source Containment (Isolation SG, WAF IPSet, S3 Policy) Guard |
+| `Pillar-18` | `Subject-01` | `code_11_iam_access_key_containment_guard.py` | `[3, 9]` | IAM AKIA Key Disable & ASIA Session Revocation Guard |
+| `Pillar-18` | `Subject-01` | `code_12_destination_nacl_and_isolation_vpc_guard.py` | `[3]` | Destination Containment (NACL, Isolation VPC, ALB Detach) Guard |
+| `Pillar-18` | `Subject-01` | `code_13_containment_preference_policy_guard.py` | `[6, 8, 9]` | Containment Preferences & StackSet Readiness Guard |
+| `Pillar-18` | `Subject-01` | `code_14_ai_investigative_agent_governance_guard.py` | `[9, 12, 17]` | AI Investigative Agent (Bedrock) Governance Guard |
+| `Pillar-18` | `Subject-01` | `code_15_case_lifecycle_and_5day_sla_guard.py` | `[5, 8, 10, 12]` | Case Lifecycle, 5-Day Activity & Secret Redaction Guard |
+| `Pillar-18` | `Subject-01` | `code_16_eventbridge_security_ir_pattern_guard.py` | `[6, 11, 12]` | EventBridge 'aws.security-ir' & Ticketing Sync Guard |
+| `Pillar-18` | `Subject-01` | `code_17_confused_deputy_source_arn_guard.py` | `[12, 15]` | Cross-Service Confused Deputy (aws:SourceArn) Guard |
+| `Pillar-18` | `Subject-01` | `code_18_eradication_and_close_account_guard.py` | `[3, 9]` | Eradication, Golden AMI Rebuild & CloseAccount Guard |
+| `Pillar-18` | `Subject-01` | `code_19_ir_six_latency_metrics_guard.py` | `[4, 7]` | AWS 6 IR Latency Metrics (MTTA, MTTC, Dwell Time) Guard |
+| `Pillar-18` | `Subject-01` | `code_20_simulation_tier_and_aar_guard.py` | `[2, 4]` | Tabletop/Purple/Red Team Simulation & AAR Guard |
