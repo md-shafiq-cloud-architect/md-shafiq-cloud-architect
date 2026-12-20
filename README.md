@@ -157,3 +157,24 @@
 | `Pillar-15` | `Subject-01` | `code_18_anti_ransomware_immutable_backup_guard.py` | `[4]` | Cloud-Native Anti-Ransomware & Object Lock Guard |
 | `Pillar-15` | `Subject-01` | `code_19_sbom_vex_slsa_supply_chain_guard.py` | `[5, 6]` | Supply Chain SBOM, VEX & SLSA Level 3 Guard |
 | `Pillar-15` | `Subject-01` | `code_20_gitops_gpg_signed_commit_and_dora_guard.py` | `[5]` | GitOps GPG-Signed Commits & EU DORA Audit Guard |
+
+| `Pillar-16` | `Subject-01` | `code_01_private_module_registry_source_guard.py` | `[1]` | Terraform Private Module Registry Guard |
+| `Pillar-16` | `Subject-01` | `code_02_module_exact_version_pinning_guard.py` | `[1]` | Module & Provider Exact Version Pinning Guard |
+| `Pillar-16` | `Subject-01` | `code_03_dependency_lock_hcl_checksum_guard.py` | `[1]` | Dependency Lock File (.terraform.lock.hcl) Guard |
+| `Pillar-16` | `Subject-01` | `code_04_multi_os_providers_lock_guard.py` | `[1]` | Cross-Platform Providers Lock & Readonly Init Guard |
+| `Pillar-16` | `Subject-01` | `code_05_no_hardcoded_provider_secrets_guard.py` | `[1]` | Hardcoded Provider Credentials & TF_VAR Guard |
+| `Pillar-16` | `Subject-01` | `code_06_provider_least_privilege_scope_guard.py` | `[1]` | Provider Least-Privilege Region & ARN Scope Guard |
+| `Pillar-16` | `Subject-01` | `code_07_separate_plan_apply_credentials_guard.py` | `[1]` | Separate Read-Only Plan & Write Apply Credentials Guard |
+| `Pillar-16` | `Subject-01` | `code_08_dynamic_oidc_provider_auth_guard.py` | `[1]` | Dynamic OIDC Provider Credentials Guard |
+| `Pillar-16` | `Subject-01` | `code_09_vault_dynamic_provider_lease_guard.py` | `[1]` | HashiCorp Vault Dynamic Provider Lease Guard |
+| `Pillar-16` | `Subject-01` | `code_10_ephemeral_resource_and_wo_arg_guard.py` | `[1]` | Ephemeral Resources & Write-Only (_wo) Zero-State Guard |
+| `Pillar-16` | `Subject-01` | `code_11_ephemeral_input_variable_guard.py` | `[1]` | Ephemeral Input Variables (ephemeral = true) Guard |
+| `Pillar-16` | `Subject-01` | `code_12_external_secrets_manager_runtime_guard.py` | `[1]` | External Secrets Manager Runtime Fetch Guard |
+| `Pillar-16` | `Subject-01` | `code_13_sensitive_output_redaction_guard.py` | `[1]` | Terraform sensitive() Function & Output Redaction Guard |
+| `Pillar-16` | `Subject-01` | `code_14_remote_state_encryption_tls_guard.py` | `[1]` | Remote State Encryption-at-Rest (KMS) & TLS Guard |
+| `Pillar-16` | `Subject-01` | `code_15_ci_only_state_write_lock_guard.py` | `[1]` | CI/HCP-Only Remote State Write & Locking Guard |
+| `Pillar-16` | `Subject-01` | `code_16_declarative_moved_import_removed_guard.py` | `[1]` | Declarative State Refactoring (moved/import/removed) Guard |
+| `Pillar-16` | `Subject-01` | `code_17_workspace_read_outputs_only_rbac_guard.py` | `[1]` | Workspace 'Read Outputs Only' RBAC Guard |
+| `Pillar-16` | `Subject-01` | `code_18_sentinel_policy_as_code_guard.py` | `[1]` | HashiCorp Sentinel Hard-Mandatory Policy Guard |
+| `Pillar-16` | `Subject-01` | `code_19_opa_rego_policy_enforcement_guard.py` | `[1]` | Open Policy Agent (OPA) Rego Plan Evaluation Guard |
+| `Pillar-16` | `Subject-01` | `code_20_hcp_run_tasks_pre_apply_gate_guard.py` | `[1]` | HCP Terraform Run Tasks Pre-Apply Scanner Guard |
