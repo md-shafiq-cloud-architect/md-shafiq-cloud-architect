@@ -90,3 +90,7 @@
 ### Pillar-08 | Subject-02-FATF-Politically-Exposed-Persons-PEPs (`code_01` – `code_15`)
 - **Linked Notes:** `Subject-02 -> Notes [1, 2, 3]`
 - **Keywords:** `FATF PEPs, Rec 12, Rec 22, UNCAC Art 52, EU AMLR 2024, BFIU, Wolfsberg PEP, Beneficial Owner, SoW, SoF`
+
+### Pillar-08 | Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 (`code_01` – `code_15`)
+- **Linked Notes:** `Subject-03 -> Notes [1, 2]`
+- **Keywords:** `FinCEN FIN-2018-G001, 31 CFR 1010.230, FIN-2026-R001, Beneficial Ownership, Control Prong, CTR, CIP, SSN, BOI`
