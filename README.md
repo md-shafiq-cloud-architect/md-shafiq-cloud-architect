@@ -2,7 +2,8 @@
 
 ---
 
-# 🛡️ MD SHAFIQUL ISLAM SHRABAN — Autonomous Cloud & AI Security Architect
+# 🛡️ MD SHAFIQUL ISLAM SHRABAN
+### **Cloud, AI & FinTech Security Architect • DevSecOps & Autonomous SOAR Engineer**
 
 **Self-Healing Multi-Cloud Security • AI/LLM Runtime Guardrails • Zero-Trust CI/CD & SOAR Engine**
 
