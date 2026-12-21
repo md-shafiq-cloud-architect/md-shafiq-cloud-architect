@@ -18,8 +18,12 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=md-shafiq-cloud-architect&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-shafiq-cloud-architect&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" />
-  <img src="https://streak-statsabout:sanitized?user=md-shafiq-cloud-architect&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=md-shafiq-cloud-architect&theme=tokyonight&hide_border=true" height="165" />
 </p>
+<p align="center">
+  <img src="https://githubusercontent.commd-shafiq-cloud-architect/md-shafiq-cloud-architect/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</p>
+
 
 ---
 
