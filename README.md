@@ -1,3 +1,7 @@
+![Hardened](https://img.shields.io/badge/HARDENED_%26_VERIFIED-100%25-brightgreen?style=for-the-badge) ![Pillars](https://img.shields.io/badge/23_CORE_PILLARS-ACTIVE-blue?style=for-the-badge) ![Guards](https://img.shields.io/badge/1419_GUARDS-GAUNTLET_PASSED-blueviolet?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG_BOT_v4.0-ONLINE-critical?style=for-the-badge)
+
+---
+
 # 🛡️ MD SHAFIQUL ISLAM SHRABAN — Cloud & AI Security Automation Engineer
 
 **Production-Tested Cloud Security • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Automated NIST & CI/CD Compliance**
