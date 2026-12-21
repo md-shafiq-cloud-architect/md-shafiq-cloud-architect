@@ -2,16 +2,15 @@
 
 ---
 
-# 🛡️ MD SHAFIQUL ISLAM SHRABAN — Cloud & AI Security Automation Engineer
+# 🛡️ MD SHAFIQUL ISLAM SHRABAN — Autonomous Cloud & AI Security Architect
 
-**Production-Tested Cloud Security • AI Runtime Guardrails (AWS Bedrock, Google SAIF, Azure AI) • Automated NIST & CI/CD Compliance**
+**Self-Healing Multi-Cloud Security • AI/LLM Runtime Guardrails • Zero-Trust CI/CD & SOAR Engine**
 
-> **23 Core Pillars • 73 Enterprise Subjects • 1419 Stress-Tested Python/IaC Scripts (100% Verified) • Automated Watchdog Bot v4.0 (✓)**  
-> *Every pillar below contains live-tested security automation, policy-as-code, and auto-remediation scripts—not theoretical notes.*  
-> **Availability:** Worldwide Async-First Remote • B2B Contract / Consulting / Full-Time (GMT+6)
+> **23 Core Security Pillars • 73 Specialized Subjects • 1,419 Live-Verified Python/IaC Guards • 24/7 Watchdog Bot v4.0 (✓)**  
+> *Proof Over Resume Claims: Every repository below houses executable, gauntlet-tested policy-as-code and auto-remediation engines—built for immediate technical evaluation.*  
+> **B2B Engagement:** Worldwide Async-First Remote (GMT+6) • **Fixed-Scope Projects • Technical Assessments • 7-Day Paid Trial Sprints**
 
 ---
-
 
 ## 📊 Live GitHub Engineering Analytics
 
