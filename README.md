@@ -430,3 +430,7 @@
 | `Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls` | `Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines` | `code_16_digital_identity_wallet_mdl_verifier.py` | `Subject-03 -> Notes [7, 9]` | NIST SP 800-63C-4, Digital Identity Wallet, mobile driver license mDL, Verifiable Credentials, Pairwise Pseudonymous ID |
 | `Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls` | `Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines` | `code_17_data_minimization_claim_reference_guard.py` | `Subject-03 -> Notes [3, 5, 6]` | NIST Figure 6-1, Attribute Reference, excessive identity proofing, disassociability, data minimization |
 | `Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls` | `Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines` | `code_18_digital_identity_acceptance_statement_guard.py` | `Subject-03 -> Notes [3, 4]` | NIST Section 5.5, Digital Identity Acceptance Statement, compensating controls, xAL risk acceptance |
+
+| Pillar | Subject | Code File | Linked Notes | Keywords |
+|---|---|---|---|---|
+| `Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail` | `Subject-01-FinCEN-SAR-Electronic-Filing-Governance` | `code_01` to `code_18` (18 Guards) | `Note 56 -> [1, 2, 3]` | FinCEN SAR, Safe Harbor, Tipping Off, Oct 2025 FAQs, XML Schema v1.7, Oct 2026 Advisory Key Terms |
