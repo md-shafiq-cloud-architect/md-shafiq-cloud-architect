@@ -8,7 +8,7 @@
 
 > **23 Core Security Pillars • 73 Specialized Subjects • 1,419 Live-Verified Python/IaC Guards • 24/7 Watchdog Bot v4.0 (✓)**  
 > *Proof Over Resume Claims: Every repository below houses executable, gauntlet-tested policy-as-code and auto-remediation engines—built for immediate technical evaluation.*  
-> **B2B Engagement:** Worldwide Async-First Remote (GMT+6) • **Fixed-Scope Projects • Technical Assessments • 7-Day Paid Trial Sprints**
+> **B2B Engagement:** Worldwide Async-First Remote (GMT+6) • **Long-Term Async B2B Team Member • Dedicated 7-Day Sprint Delivery Cycles**
 
 ---
 
@@ -20,7 +20,7 @@
   <img src="https://streak-stats.demolab.com/?user=md-shafiq-cloud-architect&theme=tokyonight&hide_border=true" height="165" />
 </p>
 <p align="center">
-  <img src="https://https://githubusercontent.commd-shafiq-cloud-architect/md-shafiq-cloud-architect/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://https://githubusercontent.com/md-shafiq-cloud-architect/md-shafiq-cloud-architect/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 
