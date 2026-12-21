@@ -12,6 +12,16 @@
 
 ---
 
+
+## 📊 Live GitHub Engineering Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=md-shafiq-cloud-architect&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-shafiq-cloud-architect&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" />
+</p>
+
+---
+
 ## ⚡ Featured Production-Tested Solutions (Start Here)
 
 * **[Master Enterprise Security Orchestrator (23-Pillar Brain)](https://github.com/md-shafiq-cloud-architect/Master-Enterprise-Security-Orchestrator)** — Unified 4-Stage Zero-Trust Control Plane connecting all 23 Pillars (`--mode=audit|canary|enforce`).
