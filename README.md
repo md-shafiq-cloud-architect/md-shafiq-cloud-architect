@@ -10,7 +10,7 @@
 
 ## ⚡ Featured Production-Tested Solutions (Start Here)
 
-* **[Master Enterprise Security Orchestrator (23-Pillar Brain)](https://github.commd-shafiq-cloud-architect/Master-Enterprise-Security-Orchestrator)** — Unified 4-Stage Zero-Trust Control Plane connecting all 23 Pillars (`--mode=audit|canary|enforce`).
+* **[Master Enterprise Security Orchestrator (23-Pillar Brain)](https://github.com/md-shafiq-cloud-architect/Master-Enterprise-Security-Orchestrator)** — Unified 4-Stage Zero-Trust Control Plane connecting all 23 Pillars (`--mode=audit|canary|enforce`).
 * **AI Runtime Guardrails & Bedrock Security** — Automated prompt-injection defense, PII redaction, and GenAI safety guardrails.
 * **Automated NIST & AWS Config Remediation** — Real-time detection and self-healing scripts for non-compliant cloud infrastructure.
 * **Zero-Trust Multi-VPC & Firewall Defense** — Hardened network perimeter, Transit Gateway segmentation, and automated firewall rules.
@@ -22,14 +22,14 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Identity Access Management Multi Account Governance.*
 
-* [Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI)
-* [Subject-02-Refining-IAM-Permissions-Like-A-Pro](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro)
-* [Subject-03-IAM-JSON-Policy-Element-Reference](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-03-IAM-JSON-Policy-Element-Reference)
-* [Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles)
-* [Subject-05-AWS-Organizations-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-05-AWS-Organizations-User-Guide)
-* [Subject-06-AWS-Control-Tower-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-06-AWS-Control-Tower-User-Guide)
-* [Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop)
-* [Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation](https://github.commd-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation)
+* [Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-01-IAM-Identity-Center-Empowering-Secure-Access-to-GenAI)
+* [Subject-02-Refining-IAM-Permissions-Like-A-Pro](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-02-Refining-IAM-Permissions-Like-A-Pro)
+* [Subject-03-IAM-JSON-Policy-Element-Reference](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-03-IAM-JSON-Policy-Element-Reference)
+* [Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-04-Delegate-Access-Across-AWS-Accounts-Using-IAM-Roles)
+* [Subject-05-AWS-Organizations-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-05-AWS-Organizations-User-Guide)
+* [Subject-06-AWS-Control-Tower-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-06-AWS-Control-Tower-User-Guide)
+* [Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-07-Least-Privilege-with-IAM-Access-Analyzer-AWS-Workshop)
+* [Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation](https://github.com/md-shafiq-cloud-architect/Pillar-01-Identity-Access-Management-Multi-Account-Governance/tree/main/Subject-08-IAM-Access-Analyzer-and-Policy-Evaluation)
 
 ---
 
@@ -37,10 +37,10 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Automated DevSecOps Infrastructure as Code.*
 
-* [Subject-01-Integrating-IAM-Access-Analyzer-into-a-CICD-Pipeline](https://github.commd-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-01-Integrating-IAM-Access-Analyzer-into-a-CICD-Pipeline)
-* [Subject-02-How-CloudFormation-Works](https://github.commd-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-02-How-CloudFormation-Works)
-* [Subject-03-AWS-CLI-Command-Reference](https://github.commd-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-03-AWS-CLI-Command-Reference)
-* [Subject-04-AWS-CloudFormation-Best-Practices](https://github.commd-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-04-AWS-CloudFormation-Best-Practices)
+* [Subject-01-Integrating-IAM-Access-Analyzer-into-a-CICD-Pipeline](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-01-Integrating-IAM-Access-Analyzer-into-a-CICD-Pipeline)
+* [Subject-02-How-CloudFormation-Works](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-02-How-CloudFormation-Works)
+* [Subject-03-AWS-CLI-Command-Reference](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-03-AWS-CLI-Command-Reference)
+* [Subject-04-AWS-CloudFormation-Best-Practices](https://github.com/md-shafiq-cloud-architect/Pillar-02-Automated-DevSecOps-Infrastructure-as-Code/tree/main/Subject-04-AWS-CloudFormation-Best-Practices)
 
 ---
 
@@ -48,11 +48,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Container Security Cryptographic Key Management.*
 
-* [Subject-01-AWS-CloudHSM-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-01-AWS-CloudHSM-User-Guide)
-* [Subject-02-AWS-KMS-Developer-Guide](https://github.commd-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-02-AWS-KMS-Developer-Guide)
-* [Subject-03-Amazon-ECS-Best-Practices-Guide](https://github.commd-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-03-Amazon-ECS-Best-Practices-Guide)
-* [Subject-04-Amazon-EKS-Best-Practices-Guide](https://github.commd-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-04-Amazon-EKS-Best-Practices-Guide)
-* [Subject-05-Amazon-ECR-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-05-Amazon-ECR-User-Guide)
+* [Subject-01-AWS-CloudHSM-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-01-AWS-CloudHSM-User-Guide)
+* [Subject-02-AWS-KMS-Developer-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-02-AWS-KMS-Developer-Guide)
+* [Subject-03-Amazon-ECS-Best-Practices-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-03-Amazon-ECS-Best-Practices-Guide)
+* [Subject-04-Amazon-EKS-Best-Practices-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-04-Amazon-EKS-Best-Practices-Guide)
+* [Subject-05-Amazon-ECR-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-03-Container-Security-Cryptographic-Key-Management/tree/main/Subject-05-Amazon-ECR-User-Guide)
 
 ---
 
@@ -60,11 +60,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Network Infrastructure Perimeter Defense.*
 
-* [Subject-01-AWS-Network-Firewall-Developer-Guide](https://github.commd-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-01-AWS-Network-Firewall-Developer-Guide)
-* [Subject-02-AWS-Verified-Access-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-02-AWS-Verified-Access-User-Guide)
-* [Subject-03-AWS-WAF-Firewall-Manager-Shield-Advanced](https://github.commd-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-03-AWS-WAF-Firewall-Manager-Shield-Advanced)
-* [Subject-04-Amazon-Route-53-Developer-Guide](https://github.commd-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-04-Amazon-Route-53-Developer-Guide)
-* [Subject-05-Multi-VPC-Architecture-Amazon-VPC-Transit-Gateway](https://github.commd-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-05-Multi-VPC-Architecture-Amazon-VPC-Transit-Gateway)
+* [Subject-01-AWS-Network-Firewall-Developer-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-01-AWS-Network-Firewall-Developer-Guide)
+* [Subject-02-AWS-Verified-Access-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-02-AWS-Verified-Access-User-Guide)
+* [Subject-03-AWS-WAF-Firewall-Manager-Shield-Advanced](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-03-AWS-WAF-Firewall-Manager-Shield-Advanced)
+* [Subject-04-Amazon-Route-53-Developer-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-04-Amazon-Route-53-Developer-Guide)
+* [Subject-05-Multi-VPC-Architecture-Amazon-VPC-Transit-Gateway](https://github.com/md-shafiq-cloud-architect/Pillar-04-Network-Infrastructure-Perimeter-Defense/tree/main/Subject-05-Multi-VPC-Architecture-Amazon-VPC-Transit-Gateway)
 
 ---
 
@@ -72,14 +72,14 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for AWS Enterprise Compliance Continuous Auditing Multi Cloud Security.*
 
-* [Subject-01-AWS-Security-Reference-Architecture](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-AWS-Security-Reference-Architecture)
-* [Subject-02-AWS-Well-Architected-Framework-Security-Pillar](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-AWS-Well-Architected-Framework-Security-Pillar)
-* [Subject-03-Operational-Best-Practices-for-NIST-SP-800-172](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Operational-Best-Practices-for-NIST-SP-800-172)
-* [Subject-04-NIST-Cybersecurity-Framework-CSF-2-0](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-NIST-Cybersecurity-Framework-CSF-2-0)
-* [Subject-05-AWS-Security-Hub-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-05-AWS-Security-Hub-User-Guide)
-* [Subject-06-Remediating-Noncompliant-Resources-with-AWS-Config-Rules](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-06-Remediating-Noncompliant-Resources-with-AWS-Config-Rules)
-* [Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper)
-* [Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock](https://github.commd-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock)
+* [Subject-01-AWS-Security-Reference-Architecture](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-AWS-Security-Reference-Architecture)
+* [Subject-02-AWS-Well-Architected-Framework-Security-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-AWS-Well-Architected-Framework-Security-Pillar)
+* [Subject-03-Operational-Best-Practices-for-NIST-SP-800-172](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Operational-Best-Practices-for-NIST-SP-800-172)
+* [Subject-04-NIST-Cybersecurity-Framework-CSF-2-0](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-NIST-Cybersecurity-Framework-CSF-2-0)
+* [Subject-05-AWS-Security-Hub-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-05-AWS-Security-Hub-User-Guide)
+* [Subject-06-Remediating-Noncompliant-Resources-with-AWS-Config-Rules](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-06-Remediating-Noncompliant-Resources-with-AWS-Config-Rules)
+* [Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-07-AWS-Well-Architected-Framework-Complete-Whitepaper)
+* [Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock](https://github.com/md-shafiq-cloud-architect/Pillar-05-AWS-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-08-Security-Guardrails-and-Observability-in-Amazon-Bedrock)
 
 ---
 
@@ -87,9 +87,9 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Google Enterprise Compliance Continuous Auditing Multi Cloud Security.*
 
-* [Subject-01-Google-Cloud-Security-Best-Practices-Center](https://github.commd-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Google-Cloud-Security-Best-Practices-Center)
-* [Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar](https://github.commd-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar)
-* [Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud](https://github.commd-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud)
+* [Subject-01-Google-Cloud-Security-Best-Practices-Center](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Google-Cloud-Security-Best-Practices-Center)
+* [Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Google-Cloud-Well-Architected-Framework-Security-Privacy-and-Compliance-Pillar)
+* [Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud](https://github.com/md-shafiq-cloud-architect/Pillar-06-Google-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Implementing-Secure-AI-Framework-Controls-in-Google-Cloud)
 
 ---
 
@@ -97,10 +97,10 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Microsoft Enterprise Compliance Continuous Auditing Multi Cloud Security.*
 
-* [Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security](https://github.commd-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security)
-* [Subject-02-Microsoft-Cloud-Security-Benchmark](https://github.commd-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Microsoft-Cloud-Security-Benchmark)
-* [Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar](https://github.commd-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar)
-* [Subject-04-Microsoft-Azure-AI-Security-and-Governance](https://github.commd-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-Microsoft-Azure-AI-Security-and-Governance)
+* [Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-01-Cloud-Adoption-Framework-Azure-Landing-Zones-Security)
+* [Subject-02-Microsoft-Cloud-Security-Benchmark](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-02-Microsoft-Cloud-Security-Benchmark)
+* [Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-03-Microsoft-Azure-Well-Architected-Framework-Security-Pillar)
+* [Subject-04-Microsoft-Azure-AI-Security-and-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-07-Microsoft-Enterprise-Compliance-Continuous-Auditing-Multi-Cloud-Security/tree/main/Subject-04-Microsoft-Azure-AI-Security-and-Governance)
 
 ---
 
@@ -108,11 +108,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Customer Due Diligence CDD KYC Sanctions Screening.*
 
-* [Subject-01-FATF-Digital-Identity-eKYC](https://github.commd-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-01-FATF-Digital-Identity-eKYC)
-* [Subject-02-FATF-Politically-Exposed-Persons-PEPs](https://github.commd-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-02-FATF-Politically-Exposed-Persons-PEPs)
-* [Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001](https://github.commd-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001)
-* [Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP](https://github.commd-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP)
-* [Subject-05-OFAC-Sanctions-Compliance-Program-Framework](https://github.commd-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-05-OFAC-Sanctions-Compliance-Program-Framework)
+* [Subject-01-FATF-Digital-Identity-eKYC](https://github.com/md-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-01-FATF-Digital-Identity-eKYC)
+* [Subject-02-FATF-Politically-Exposed-Persons-PEPs](https://github.com/md-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-02-FATF-Politically-Exposed-Persons-PEPs)
+* [Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001](https://github.com/md-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001)
+* [Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP](https://github.com/md-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP)
+* [Subject-05-OFAC-Sanctions-Compliance-Program-Framework](https://github.com/md-shafiq-cloud-architect/Pillar-08-Customer-Due-Diligence-CDD-KYC-Sanctions-Screening/tree/main/Subject-05-OFAC-Sanctions-Compliance-Program-Framework)
 
 ---
 
@@ -120,11 +120,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Risk Based Approach RBA Enterprise Risk Assessment.*
 
-* [Subject-01-The-FATF-40-Recommendations-Global-AML-CFT-Standards](https://github.commd-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-01-The-FATF-40-Recommendations-Global-AML-CFT-Standards)
-* [Subject-02-FATF-Virtual-Assets-VASPs-R15-2026-Update](https://github.commd-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-02-FATF-Virtual-Assets-VASPs-R15-2026-Update)
-* [Subject-03-FATF-RBA-Guidance-The-Banking-Sector](https://github.commd-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-03-FATF-RBA-Guidance-The-Banking-Sector)
-* [Subject-04-FFIEC-BSA-AML-Risk-Assessment](https://github.commd-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-04-FFIEC-BSA-AML-Risk-Assessment)
-* [Subject-05-Wolfsberg-Risk-Assessment-ML-Sanctions-ABC](https://github.commd-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-05-Wolfsberg-Risk-Assessment-ML-Sanctions-ABC)
+* [Subject-01-The-FATF-40-Recommendations-Global-AML-CFT-Standards](https://github.com/md-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-01-The-FATF-40-Recommendations-Global-AML-CFT-Standards)
+* [Subject-02-FATF-Virtual-Assets-VASPs-R15-2026-Update](https://github.com/md-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-02-FATF-Virtual-Assets-VASPs-R15-2026-Update)
+* [Subject-03-FATF-RBA-Guidance-The-Banking-Sector](https://github.com/md-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-03-FATF-RBA-Guidance-The-Banking-Sector)
+* [Subject-04-FFIEC-BSA-AML-Risk-Assessment](https://github.com/md-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-04-FFIEC-BSA-AML-Risk-Assessment)
+* [Subject-05-Wolfsberg-Risk-Assessment-ML-Sanctions-ABC](https://github.com/md-shafiq-cloud-architect/Pillar-09-Risk-Based-Approach-RBA-Enterprise-Risk-Assessment/tree/main/Subject-05-Wolfsberg-Risk-Assessment-ML-Sanctions-ABC)
 
 ---
 
@@ -132,11 +132,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Real Time Transaction Monitoring Red Flag Detection.*
 
-* [Subject-01-FATF-Virtual-Asset-Red-Flag-Detection](https://github.commd-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-01-FATF-Virtual-Asset-Red-Flag-Detection)
-* [Subject-02-Trade-Based-Money-Laundering-Risk-Indicators](https://github.commd-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-02-Trade-Based-Money-Laundering-Risk-Indicators)
-* [Subject-03-FinCEN-Ransomware-Advisory-Red-Flag-Detection](https://github.commd-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-03-FinCEN-Ransomware-Advisory-Red-Flag-Detection)
-* [Subject-04-FinCEN-Illicit-CVC-Activity-Red-Flag-Detection](https://github.commd-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-04-FinCEN-Illicit-CVC-Activity-Red-Flag-Detection)
-* [Subject-05-FATF-Correspondent-Banking-Services-Monitoring](https://github.commd-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-05-FATF-Correspondent-Banking-Services-Monitoring)
+* [Subject-01-FATF-Virtual-Asset-Red-Flag-Detection](https://github.com/md-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-01-FATF-Virtual-Asset-Red-Flag-Detection)
+* [Subject-02-Trade-Based-Money-Laundering-Risk-Indicators](https://github.com/md-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-02-Trade-Based-Money-Laundering-Risk-Indicators)
+* [Subject-03-FinCEN-Ransomware-Advisory-Red-Flag-Detection](https://github.com/md-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-03-FinCEN-Ransomware-Advisory-Red-Flag-Detection)
+* [Subject-04-FinCEN-Illicit-CVC-Activity-Red-Flag-Detection](https://github.com/md-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-04-FinCEN-Illicit-CVC-Activity-Red-Flag-Detection)
+* [Subject-05-FATF-Correspondent-Banking-Services-Monitoring](https://github.com/md-shafiq-cloud-architect/Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection/tree/main/Subject-05-FATF-Correspondent-Banking-Services-Monitoring)
 
 ---
 
@@ -144,11 +144,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Regulatory Reporting SAR CTR Filing Audit Trail.*
 
-* [Subject-01-FinCEN-SAR-Electronic-Filing-Governance](https://github.commd-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-01-FinCEN-SAR-Electronic-Filing-Governance)
-* [Subject-02-FinCEN-CTR-Electronic-Filing-Governance](https://github.commd-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-02-FinCEN-CTR-Electronic-Filing-Governance)
-* [Subject-03-FinCEN-SAR-Trends-314b-Gatekeeper-Governance](https://github.commd-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-03-FinCEN-SAR-Trends-314b-Gatekeeper-Governance)
-* [Subject-04-FinCEN-CVC-Virtual-Currency-Business-Models](https://github.commd-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-04-FinCEN-CVC-Virtual-Currency-Business-Models)
-* [Subject-05-BSA-Recordkeeping-And-Funds-Travel-Rule](https://github.commd-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-05-BSA-Recordkeeping-And-Funds-Travel-Rule)
+* [Subject-01-FinCEN-SAR-Electronic-Filing-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-01-FinCEN-SAR-Electronic-Filing-Governance)
+* [Subject-02-FinCEN-CTR-Electronic-Filing-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-02-FinCEN-CTR-Electronic-Filing-Governance)
+* [Subject-03-FinCEN-SAR-Trends-314b-Gatekeeper-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-03-FinCEN-SAR-Trends-314b-Gatekeeper-Governance)
+* [Subject-04-FinCEN-CVC-Virtual-Currency-Business-Models](https://github.com/md-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-04-FinCEN-CVC-Virtual-Currency-Business-Models)
+* [Subject-05-BSA-Recordkeeping-And-Funds-Travel-Rule](https://github.com/md-shafiq-cloud-architect/Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail/tree/main/Subject-05-BSA-Recordkeeping-And-Funds-Travel-Rule)
 
 ---
 
@@ -156,11 +156,11 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for AI ML Fraud Prevention FinTech Security Controls.*
 
-* [Subject-01-FATF-New-Technologies-AML-CFT-Opportunities-Challenges](https://github.commd-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-01-FATF-New-Technologies-AML-CFT-Opportunities-Challenges)
-* [Subject-02-PCI-DSS-v4-0-1-Payment-Security-Controls](https://github.commd-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-02-PCI-DSS-v4-0-1-Payment-Security-Controls)
-* [Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines](https://github.commd-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines)
-* [Subject-04-FinCEN-Cyber-Events-And-Cyber-Enabled-Crime-SAR](https://github.commd-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-04-FinCEN-Cyber-Events-And-Cyber-Enabled-Crime-SAR)
-* [Subject-05-FATF-New-Technologies-AI-ML-PETs-Governance](https://github.commd-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-05-FATF-New-Technologies-AI-ML-PETs-Governance)
+* [Subject-01-FATF-New-Technologies-AML-CFT-Opportunities-Challenges](https://github.com/md-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-01-FATF-New-Technologies-AML-CFT-Opportunities-Challenges)
+* [Subject-02-PCI-DSS-v4-0-1-Payment-Security-Controls](https://github.com/md-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-02-PCI-DSS-v4-0-1-Payment-Security-Controls)
+* [Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines](https://github.com/md-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-03-NIST-SP-800-63-Digital-Identity-Guidelines)
+* [Subject-04-FinCEN-Cyber-Events-And-Cyber-Enabled-Crime-SAR](https://github.com/md-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-04-FinCEN-Cyber-Events-And-Cyber-Enabled-Crime-SAR)
+* [Subject-05-FATF-New-Technologies-AI-ML-PETs-Governance](https://github.com/md-shafiq-cloud-architect/Pillar-12-AI-ML-Fraud-Prevention-FinTech-Security-Controls/tree/main/Subject-05-FATF-New-Technologies-AI-ML-PETs-Governance)
 
 ---
 
@@ -168,7 +168,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Linux OS Server Hardening Firewall SSH Security.*
 
-* [Subject-01-Linux-Security-Ubuntu-Server-Official-Security](https://github.commd-shafiq-cloud-architect/Pillar-13-Linux-OS-Server-Hardening-Firewall-SSH-Security/tree/main/Subject-01-Linux-Security-Ubuntu-Server-Official-Security)
+* [Subject-01-Linux-Security-Ubuntu-Server-Official-Security](https://github.com/md-shafiq-cloud-architect/Pillar-13-Linux-OS-Server-Hardening-Firewall-SSH-Security/tree/main/Subject-01-Linux-Security-Ubuntu-Server-Official-Security)
 
 ---
 
@@ -176,7 +176,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Kubernetes Container Security RBAC Image Scanning.*
 
-* [Subject-01-NIST-SP-800-190-Application-Container-Security-Guide](https://github.commd-shafiq-cloud-architect/Pillar-14-Kubernetes-Container-Security-RBAC-Image-Scanning/tree/main/Subject-01-NIST-SP-800-190-Application-Container-Security-Guide)
+* [Subject-01-NIST-SP-800-190-Application-Container-Security-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-14-Kubernetes-Container-Security-RBAC-Image-Scanning/tree/main/Subject-01-NIST-SP-800-190-Application-Container-Security-Guide)
 
 ---
 
@@ -184,7 +184,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Terraform IaC Security Ansible HashiCorp Vault.*
 
-* [Subject-01-Cloud-Native-and-CNCF-Cloud-Native-Security](https://github.commd-shafiq-cloud-architect/Pillar-15-Terraform-IaC-Security-Ansible-HashiCorp-Vault/tree/main/Subject-01-Cloud-Native-and-CNCF-Cloud-Native-Security)
+* [Subject-01-Cloud-Native-and-CNCF-Cloud-Native-Security](https://github.com/md-shafiq-cloud-architect/Pillar-15-Terraform-IaC-Security-Ansible-HashiCorp-Vault/tree/main/Subject-01-Cloud-Native-and-CNCF-Cloud-Native-Security)
 
 ---
 
@@ -192,7 +192,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Terraform IaC Secrets Management Security.*
 
-* [Subject-01-HashiCorp-Terraform-Security-Best-Practices](https://github.commd-shafiq-cloud-architect/Pillar-16-Terraform-IaC-Secrets-Management-Security/tree/main/Subject-01-HashiCorp-Terraform-Security-Best-Practices)
+* [Subject-01-HashiCorp-Terraform-Security-Best-Practices](https://github.com/md-shafiq-cloud-architect/Pillar-16-Terraform-IaC-Secrets-Management-Security/tree/main/Subject-01-HashiCorp-Terraform-Security-Best-Practices)
 
 ---
 
@@ -200,7 +200,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Incident Response SOAR Automated Remediation.*
 
-* [Subject-01-NIST-SP-800-61-Rev-3-Incident-Response-Recommendations](https://github.commd-shafiq-cloud-architect/Pillar-17-Incident-Response-SOAR-Automated-Remediation/tree/main/Subject-01-NIST-SP-800-61-Rev-3-Incident-Response-Recommendations)
+* [Subject-01-NIST-SP-800-61-Rev-3-Incident-Response-Recommendations](https://github.com/md-shafiq-cloud-architect/Pillar-17-Incident-Response-SOAR-Automated-Remediation/tree/main/Subject-01-NIST-SP-800-61-Rev-3-Incident-Response-Recommendations)
 
 ---
 
@@ -208,7 +208,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Cloud DFIR Digital Forensics Incident Response.*
 
-* [Subject-01-AWS-Security-Incident-Response-Guide-and-User-Guide](https://github.commd-shafiq-cloud-architect/Pillar-18-Cloud-DFIR-Digital-Forensics-Incident-Response/tree/main/Subject-01-AWS-Security-Incident-Response-Guide-and-User-Guide)
+* [Subject-01-AWS-Security-Incident-Response-Guide-and-User-Guide](https://github.com/md-shafiq-cloud-architect/Pillar-18-Cloud-DFIR-Digital-Forensics-Incident-Response/tree/main/Subject-01-AWS-Security-Incident-Response-Guide-and-User-Guide)
 
 ---
 
@@ -216,7 +216,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for AI Agent LLM Security Guardrails.*
 
-* [Subject-01-OWASP-Top-10-for-LLM-Applications-2026](https://github.commd-shafiq-cloud-architect/Pillar-19-AI-Agent-LLM-Security-Guardrails/tree/main/Subject-01-OWASP-Top-10-for-LLM-Applications-2026)
+* [Subject-01-OWASP-Top-10-for-LLM-Applications-2026](https://github.com/md-shafiq-cloud-architect/Pillar-19-AI-Agent-LLM-Security-Guardrails/tree/main/Subject-01-OWASP-Top-10-for-LLM-Applications-2026)
 
 ---
 
@@ -224,7 +224,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for CICD Pipeline Software Supply Chain Security.*
 
-* [Subject-01-SLSA-Framework-v1.2-Supply-Chain-Security](https://github.commd-shafiq-cloud-architect/Pillar-20-CICD-Pipeline-Software-Supply-Chain-Security/tree/main/Subject-01-SLSA-Framework-v1.2-Supply-Chain-Security)
+* [Subject-01-SLSA-Framework-v1.2-Supply-Chain-Security](https://github.com/md-shafiq-cloud-architect/Pillar-20-CICD-Pipeline-Software-Supply-Chain-Security/tree/main/Subject-01-SLSA-Framework-v1.2-Supply-Chain-Security)
 
 ---
 
@@ -232,7 +232,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Web3 Smart Contract Security On Chain AML.*
 
-* [Subject-01-OWASP-Smart-Contract-Top-10-2026](https://github.commd-shafiq-cloud-architect/Pillar-21-Web3-Smart-Contract-Security-On-Chain-AML/tree/main/Subject-01-OWASP-Smart-Contract-Top-10-2026)
+* [Subject-01-OWASP-Smart-Contract-Top-10-2026](https://github.com/md-shafiq-cloud-architect/Pillar-21-Web3-Smart-Contract-Security-On-Chain-AML/tree/main/Subject-01-OWASP-Smart-Contract-Top-10-2026)
 
 ---
 
@@ -240,7 +240,7 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for HashiCorp Vault Secrets Zero Trust Hardening.*
 
-* [Subject-01-Vault-Production-Hardening-Baseline-And-Extended](https://github.commd-shafiq-cloud-architect/Pillar-22-HashiCorp-Vault-Secrets-Zero-Trust-Hardening/tree/main/Subject-01-Vault-Production-Hardening-Baseline-And-Extended)
+* [Subject-01-Vault-Production-Hardening-Baseline-And-Extended](https://github.com/md-shafiq-cloud-architect/Pillar-22-HashiCorp-Vault-Secrets-Zero-Trust-Hardening/tree/main/Subject-01-Vault-Production-Hardening-Baseline-And-Extended)
 
 ---
 
@@ -248,4 +248,4 @@
 
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for GitHub Actions CICD Pipeline Hardening.*
 
-* [Subject-01-Security-Hardening-for-GitHub-Actions](https://github.commd-shafiq-cloud-architect/Pillar-23-GitHub-Actions-CICD-Pipeline-Hardening/tree/main/Subject-01-Security-Hardening-for-GitHub-Actions)
+* [Subject-01-Security-Hardening-for-GitHub-Actions](https://github.com/md-shafiq-cloud-architect/Pillar-23-GitHub-Actions-CICD-Pipeline-Hardening/tree/main/Subject-01-Security-Hardening-for-GitHub-Actions)
