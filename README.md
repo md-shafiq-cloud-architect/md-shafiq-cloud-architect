@@ -434,3 +434,4 @@
 | Pillar | Subject | Code File | Linked Notes | Keywords |
 |---|---|---|---|---|
 | `Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail` | `Subject-01-FinCEN-SAR-Electronic-Filing-Governance` | `code_01` to `code_18` (18 Guards) | `Note 56 -> [1, 2, 3]` | FinCEN SAR, Safe Harbor, Tipping Off, Oct 2025 FAQs, XML Schema v1.7, Oct 2026 Advisory Key Terms |
+| `Pillar-11-Regulatory-Reporting-SAR-CTR-Filing-Audit-Trail` | `Subject-02-FinCEN-CTR-Electronic-Filing-Governance` | `code_01` to `code_18` (18 CTR Guards) | `Note 57 -> [1, 2, 3, 4, 5, 6]` | FinCEN CTR, 31 CFR 1010.311, FIN-2020-R001, FIN-2026-R002, CTRX XML Schema v1.8, SDTM |
