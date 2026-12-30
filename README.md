@@ -266,3 +266,7 @@
 > *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for GitHub Actions CICD Pipeline Hardening.*
 
 * [Subject-01-Security-Hardening-for-GitHub-Actions](https://github.com/md-shafiq-cloud-architect/Pillar-23-GitHub-Actions-CICD-Pipeline-Hardening/tree/main/Subject-01-Security-Hardening-for-GitHub-Actions)
+
+### Pillar-26-Apple-Ecosystem-Hardening
+*Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Apple Ecosystem Hardening.*
+- [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com) — 20 Guards (`code_01`..`code_20` | Notes ``)
