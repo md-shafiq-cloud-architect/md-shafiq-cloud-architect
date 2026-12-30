@@ -270,3 +270,4 @@
 ### Pillar-26-Apple-Ecosystem-Hardening
 *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Apple Ecosystem Hardening.*
 - [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com) — 20 Guards (`code_01`..`code_20` | Notes ``)
+- [Subject-02-CIS-Apple-iPadOS-26](https://github.com) — 10 Guards (`code_01`..`code_10` | Notes `[1..5]` | BYOD Consent, Managed Open-In, AirDrop, Passcode, Per-App VPN, DDM, PCC/AI)
