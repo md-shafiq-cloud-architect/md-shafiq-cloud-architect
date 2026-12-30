@@ -271,3 +271,4 @@
 *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Apple Ecosystem Hardening.*
 - [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com) — 20 Guards (`code_01`..`code_20` | Notes ``)
 - [Subject-02-CIS-Apple-iPadOS-26](https://github.com) — 10 Guards (`code_01`..`code_10` | Notes `[1..5]` | BYOD Consent, Managed Open-In, AirDrop, Passcode, Per-App VPN, DDM, PCC/AI)
+- [Subject-03-CIS-Apple-iPadOS-27](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-03-CIS-Apple-iPadOS-27) — 20 Guards (`code_01`..`code_20` | Notes `[1..4]` | Account-Driven User Enrollment, DDM External AI/Passcode/Account Takeover, Managed Open-In, Per-App VPN, Shared iPad Guest Mode, GRIDs)
