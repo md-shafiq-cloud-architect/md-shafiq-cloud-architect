@@ -1,9 +1,9 @@
-![Hardened](https://img.shields.io/badge/HARDENED_%26_VERIFIED-100%25-brightgreen?style=for-the-badge) ![Pillars](https://img.shields.io/badge/23_CORE_PILLARS-ACTIVE-blue?style=for-the-badge) ![Guards](https://img.shields.io/badge/1749_GUARDS-GAUNTLET_PASSED-blueviolet?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG_BOT_v4.0-ONLINE-critical?style=for-the-badge)
+![Hardened](https://img.shields.io/badge/HARDENED_%26_VERIFIED-100%25-brightgreen?style=for-the-badge) ![Pillars](https://img.shields.io/badge/28_CORE_PILLARS-ACTIVE-blue?style=for-the-badge) ![Guards](https://img.shields.io/badge/1749_GUARDS-GAUNTLET_PASSED-blueviolet?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG_BOT_v4.0-ONLINE-critical?style=for-the-badge)
 
 ---
 
 # 🛡️ MD SHAFIQUL ISLAM SHRABAN
-### **Cloud, AI & FinTech Security Architect • DevSecOps & Autonomous SOAR Engineer**
+### Enterprise Cloud, AI, FinTech/AML & Zero-Trust Security Architect • DevSecOps & Autonomous SOAR Engineer
 
 **Self-Healing Multi-Cloud Security • AI/LLM Runtime Guardrails • Zero-Trust CI/CD & SOAR Engine**
 
