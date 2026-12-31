@@ -287,3 +287,7 @@
 
 ### [Pillar-25-Windows-Endpoint-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening)
 - [Subject-04-CIS-Microsoft-Windows-11-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-04-CIS-Microsoft-Windows-11-Enterprise) — 20 Guards (`code_01`..`code_20` | Notes `[1..75]` | CIS Windows 11 Enterprise v5.1.1 / 26H2 Baseline v3.0, Account/Lockout, User Rights, Security Options, System Services, Defender Firewall, Advanced Audit, SecGuide/MSS, SMB 3.1.1/Hardened UNC/IPv6, Ready Print/IPPS, VBS/HVCI/Credential Guard, LAPS/LSASS RunAsPPL, BitLocker FVE, MDAG, RDS NLA, Recall Off, WTDS, PowerShell/Sandbox & WPAD)
+
+### Pillar-25: Windows Endpoint Hardening (`Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus`)
+- **Verified Scripts:** `code_01` to `code_20` (CIS Benchmark v1.0.1 — 55 Controls, 83/83 Pytest Verified)
+- **Keywords:** Microsoft Intune, Defender Antivirus, ASR Rules, MAPS, Block at First Sight, LSASS, PUA, Network Protection
