@@ -271,7 +271,7 @@
 
 ### 🏛️ [Pillar-24-Zero-Trust-Remote-Architecture](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture)
 
-> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+> *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Zero Trust Remote Architecture, VPN, ZTNA & Enterprise Telework BYOD Security.*
 
 * [Subject-01-Zero-Trust-Architecture](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture/tree/main/Subject-01-Zero-Trust-Architecture)
 * [Subject-02-Enterprise-Telework-Remote-BYOD](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture/tree/main/Subject-02-Enterprise-Telework-Remote-BYOD)
@@ -280,7 +280,7 @@
 
 ### 🏛️ [Pillar-25-Windows-Endpoint-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening)
 
-> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+> *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Windows Endpoint Hardening across Intune Defender Antivirus, Windows 11 & Stand-alone GPO.*
 
 * [Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus)
 * [Subject-02-CIS-Microsoft-Intune-for-Windows-11](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-02-CIS-Microsoft-Intune-for-Windows-11)
@@ -291,7 +291,7 @@
 
 ### 🏛️ [Pillar-26-Apple-Ecosystem-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening)
 
-> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+> *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Apple Ecosystem Hardening across macOS, iOS & iPadOS CIS Benchmarks and MDM.*
 
 * [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-01-CIS-Apple-macOS-27-Golden-Gate)
 * [Subject-02-CIS-Apple-iPadOS-26](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-02-CIS-Apple-iPadOS-26)
@@ -303,7 +303,7 @@
 
 ### 🏛️ [Pillar-27-Cloud-SaaS-Productivity-Security](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security)
 
-> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+> *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Cloud SaaS & Productivity Security across Microsoft 365 & Google Workspace.*
 
 * [Subject-01-CIS-Microsoft-Office-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-01-CIS-Microsoft-Office-Enterprise)
 * [Subject-02-CIS-Microsoft-365-Foundations](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-02-CIS-Microsoft-365-Foundations)
@@ -313,7 +313,7 @@
 
 ### 🏛️ [Pillar-28-Mobile-Browser-Endpoint-Security](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security)
 
-> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+> *Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Mobile Device & Enterprise Browser Hardening for Zero-Trust Endpoints.*
 
 * [Subject-01-CIS-Google-Android](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-01-CIS-Google-Android)
 * [Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser)
