@@ -1,4 +1,4 @@
-![Hardened](https://img.shields.io/badge/HARDENED_%26_VERIFIED-100%25-brightgreen?style=for-the-badge) ![Pillars](https://img.shields.io/badge/23_CORE_PILLARS-ACTIVE-blue?style=for-the-badge) ![Guards](https://img.shields.io/badge/1419_GUARDS-GAUNTLET_PASSED-blueviolet?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG_BOT_v4.0-ONLINE-critical?style=for-the-badge)
+![Hardened](https://img.shields.io/badge/HARDENED_%26_VERIFIED-100%25-brightgreen?style=for-the-badge) ![Pillars](https://img.shields.io/badge/23_CORE_PILLARS-ACTIVE-blue?style=for-the-badge) ![Guards](https://img.shields.io/badge/1749_GUARDS-GAUNTLET_PASSED-blueviolet?style=for-the-badge) ![Watchdog](https://img.shields.io/badge/WATCHDOG_BOT_v4.0-ONLINE-critical?style=for-the-badge)
 
 ---
 
@@ -7,7 +7,7 @@
 
 **Self-Healing Multi-Cloud Security • AI/LLM Runtime Guardrails • Zero-Trust CI/CD & SOAR Engine**
 
-> **23 Core Security Pillars • 73 Specialized Subjects • 1,419 Live-Verified Python/IaC Guards • 24/7 Watchdog Bot v4.0 (✓)**  
+> **28 Core Security Pillars • 89 Specialized Subjects • 1,749 Live-Verified Python/IaC Guards • 24/7 Watchdog Bot v4.0 (✓)**  
 > *Proof Over Resume Claims: Every repository below houses executable, gauntlet-tested policy-as-code and auto-remediation engines—built for immediate technical evaluation.*  
 > **B2B Engagement:** Worldwide Async-First Remote (GMT+6) • **Long-Term Async B2B Team Member • Dedicated 7-Day Sprint Delivery Cycles**
 
@@ -27,7 +27,7 @@
 
 ## ⚡ Featured Production-Tested Solutions (Start Here)
 
-* **[Master Enterprise Security Orchestrator (23-Pillar Brain)](https://github.com/md-shafiq-cloud-architect/Master-Enterprise-Security-Orchestrator)** — Unified 4-Stage Zero-Trust Control Plane connecting all 23 Pillars (`--mode=audit|canary|enforce`).
+* **[Master Enterprise Security Orchestrator (28-Pillar Brain)](https://github.com/md-shafiq-cloud-architect/Master-Enterprise-Security-Orchestrator)** — Unified 4-Stage Zero-Trust Control Plane connecting all 28 Pillars (`--mode=audit|canary|enforce`).
 * **AI Runtime Guardrails & Bedrock Security** — Automated prompt-injection defense, PII redaction, and GenAI safety guardrails.
 * **Automated NIST & AWS Config Remediation** — Real-time detection and self-healing scripts for non-compliant cloud infrastructure.
 * **Zero-Trust Multi-VPC & Firewall Defense** — Hardened network perimeter, Transit Gateway segmentation, and automated firewall rules.
@@ -267,27 +267,53 @@
 
 * [Subject-01-Security-Hardening-for-GitHub-Actions](https://github.com/md-shafiq-cloud-architect/Pillar-23-GitHub-Actions-CICD-Pipeline-Hardening/tree/main/Subject-01-Security-Hardening-for-GitHub-Actions)
 
-### Pillar-26-Apple-Ecosystem-Hardening
-*Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Apple Ecosystem Hardening.*
-- [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com) — 20 Guards (`code_01`..`code_20` | Notes ``)
-- [Subject-02-CIS-Apple-iPadOS-26](https://github.com) — 10 Guards (`code_01`..`code_10` | Notes `[1..5]` | BYOD Consent, Managed Open-In, AirDrop, Passcode, Per-App VPN, DDM, PCC/AI)
-- [Subject-03-CIS-Apple-iPadOS-27](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-03-CIS-Apple-iPadOS-27) — 20 Guards (`code_01`..`code_20` | Notes `[1..4]` | Account-Driven User Enrollment, DDM External AI/Passcode/Account Takeover, Managed Open-In, Per-App VPN, Shared iPad Guest Mode, GRIDs)
-- [Subject-04-CIS-Apple-iOS-26-and-iPadOS-26-Intune](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-04-CIS-Apple-iOS-26-and-iPadOS-26-Intune) — 20 Guards (`code_01`..`code_20` | Notes `[1..13]` | Intune BYOD/Supervised, VPN Enforce Routes, DDM Software Update/BSI, Wipe-Free Migration, Compliance <=7d Validity, Stolen Device Protection)
-- [Subject-05-CIS-Apple-macOS-26-Tahoe-Intune](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-05-CIS-Apple-macOS-26-Tahoe-Intune) — 20 Guards (`code_01`..`code_20` | Notes `[1..13]` | Intune macOS 26 Tahoe, FileVault Zero-Bypass, Destroy FV Key on Standby, DDM Passcode/Updates, BSI Cryptex, Platform SSO, Gatekeeper, Apple Intelligence & Siri Lock)
+---
 
-### Pillar-28-Mobile-Browser-Endpoint-Security
-*Working Code: Automated security guardrails, zero-trust enforcement & self-healing scripts for Android Mobile & Google Chrome Enterprise.*
-- [Subject-01-CIS-Google-Android](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-01-CIS-Google-Android) — 20 Guards (`code_01`..`code_20` | Notes `` | Android 17 QPR2, AMAPI UnifiedUpdatePolicy, Google Find Hub, Play Protect Live Threat Detection, AAPM 2G/USB/Intrusion Log, Chrome Mobile Privacy)
-- [Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser) — 20 Guards (`code_01`..`code_20` | Notes `[1..14]` | Chrome Enterprise v1.1.1, Site Isolation, Post-Quantum ML-KEM TLS, DBSC & App-Bound Encryption, Safe Browsing v5, GenAI/Gemini Nano & Shadow AI DLP, MV3-Only)
+### 🏛️ [Pillar-24-Zero-Trust-Remote-Architecture](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture)
 
-### [Pillar-27-Cloud-SaaS-Productivity-Security](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security)
-- [Subject-01-CIS-Microsoft-Office-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-01-CIS-Microsoft-Office-Enterprise) — 20 Guards (`code_01`..`code_20` | Notes `[1..16]` | CIS Office Enterprise v2.0.1, BSM 2026, ADMX 5568.1000, IE FeatureControl, Excel File Block/XLL/VBA/XLM, IRM AES-256 & AMSI, Outlook Kerberos/RPC/CVE-2017-11774)
-- [Subject-02-CIS-Microsoft-365-Foundations](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-02-CIS-Microsoft-365-Foundations) — 20 Guards (`code_01`..`code_20` | Notes `[1..37]` | CIS M365 Foundations v8.0.0, Phishing-Resistant FIDO2 MFA, Token Protection, CVE-2025-53786 SP Hygiene, Copilot DLP, Defender ZAP/AIR, Direct Send Rejection, SharePoint/Teams & Fabric Power BI)
-- [Subject-03-CIS-Google-Workspace-Foundations](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-03-CIS-Google-Workspace-Foundations) — 20 Guards (`code_01`..`code_20` | Notes `[1..14]` | CIS Google Workspace v1.4.1, 2-4 Super Admins, Drive Allowlist & DLP, 2048-bit DKIM/SPF/DMARC, Hardware Security Keys & APP, Context-Aware Geo-Block, 12h/16h Sessions & Alert Center Rules)
+> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
 
-### [Pillar-25-Windows-Endpoint-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening)
-- [Subject-04-CIS-Microsoft-Windows-11-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-04-CIS-Microsoft-Windows-11-Enterprise) — 20 Guards (`code_01`..`code_20` | Notes `[1..75]` | CIS Windows 11 Enterprise v5.1.1 / 26H2 Baseline v3.0, Account/Lockout, User Rights, Security Options, System Services, Defender Firewall, Advanced Audit, SecGuide/MSS, SMB 3.1.1/Hardened UNC/IPv6, Ready Print/IPPS, VBS/HVCI/Credential Guard, LAPS/LSASS RunAsPPL, BitLocker FVE, MDAG, RDS NLA, Recall Off, WTDS, PowerShell/Sandbox & WPAD)
+* [Subject-01-Zero-Trust-Architecture](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture/tree/main/Subject-01-Zero-Trust-Architecture)
+* [Subject-02-Enterprise-Telework-Remote-BYOD](https://github.com/md-shafiq-cloud-architect/Pillar-24-Zero-Trust-Remote-Architecture/tree/main/Subject-02-Enterprise-Telework-Remote-BYOD)
 
-### Pillar-25: Windows Endpoint Hardening (`Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus`)
-- **Verified Scripts:** `code_01` to `code_20` (CIS Benchmark v1.0.1 — 55 Controls, 83/83 Pytest Verified)
-- **Keywords:** Microsoft Intune, Defender Antivirus, ASR Rules, MAPS, Block at First Sight, LSASS, PUA, Network Protection
+---
+
+### 🏛️ [Pillar-25-Windows-Endpoint-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening)
+
+> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+
+* [Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-01-CIS-Microsoft-Intune-for-Defender-Antivirus)
+* [Subject-02-CIS-Microsoft-Intune-for-Windows-11](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-02-CIS-Microsoft-Intune-for-Windows-11)
+* [Subject-03-CIS-Microsoft-Windows-11-Stand-alone](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-03-CIS-Microsoft-Windows-11-Stand-alone)
+* [Subject-04-CIS-Microsoft-Windows-11-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-25-Windows-Endpoint-Hardening/tree/main/Subject-04-CIS-Microsoft-Windows-11-Enterprise)
+
+---
+
+### 🏛️ [Pillar-26-Apple-Ecosystem-Hardening](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening)
+
+> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+
+* [Subject-01-CIS-Apple-macOS-27-Golden-Gate](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-01-CIS-Apple-macOS-27-Golden-Gate)
+* [Subject-02-CIS-Apple-iPadOS-26](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-02-CIS-Apple-iPadOS-26)
+* [Subject-03-CIS-Apple-iPadOS-27](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-03-CIS-Apple-iPadOS-27)
+* [Subject-04-CIS-Apple-iOS-26-and-iPadOS-26-Intune](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-04-CIS-Apple-iOS-26-and-iPadOS-26-Intune)
+* [Subject-05-CIS-Apple-macOS-26-Tahoe-Intune](https://github.com/md-shafiq-cloud-architect/Pillar-26-Apple-Ecosystem-Hardening/tree/main/Subject-05-CIS-Apple-macOS-26-Tahoe-Intune)
+
+---
+
+### 🏛️ [Pillar-27-Cloud-SaaS-Productivity-Security](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security)
+
+> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+
+* [Subject-01-CIS-Microsoft-Office-Enterprise](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-01-CIS-Microsoft-Office-Enterprise)
+* [Subject-02-CIS-Microsoft-365-Foundations](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-02-CIS-Microsoft-365-Foundations)
+* [Subject-03-CIS-Google-Workspace-Foundations](https://github.com/md-shafiq-cloud-architect/Pillar-27-Cloud-SaaS-Productivity-Security/tree/main/Subject-03-CIS-Google-Workspace-Foundations)
+
+---
+
+### 🏛️ [Pillar-28-Mobile-Browser-Endpoint-Security](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security)
+
+> *Working Code: Enterprise zero-trust security guardrails and self-healing hardening scripts*
+
+* [Subject-01-CIS-Google-Android](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-01-CIS-Google-Android)
+* [Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser](https://github.com/md-shafiq-cloud-architect/Pillar-28-Mobile-Browser-Endpoint-Security/tree/main/Subject-02-CIS-Google-Chrome-Enterprise-Core-Browser)
